@@ -1,0 +1,46 @@
+testbench,check,result,limit,verdict
+sch_tb13_logic,0.8 V logic: input counted as high above,49.84 % of the supply,45 .. 55 % of the supply,PASS
+sch_tb13_logic,   counted as low below,49.59 % of the supply,45 .. 55 % of the supply,PASS
+sch_tb13_logic,   low level into the shift register,0.003655 V,<= 0.8 V,PASS
+sch_tb13_logic,1.2 V logic: input counted as high above,49.92 % of the supply,45 .. 55 % of the supply,PASS
+sch_tb13_logic,   counted as low below,49.67 % of the supply,45 .. 55 % of the supply,PASS
+sch_tb13_logic,   low level into the shift register,0.003655 V,<= 0.8 V,PASS
+sch_tb13_logic,1.8 V logic: input counted as high above,49.98 % of the supply,45 .. 55 % of the supply,PASS
+sch_tb13_logic,   counted as low below,49.73 % of the supply,45 .. 55 % of the supply,PASS
+sch_tb13_logic,   low level into the shift register,0.003655 V,<= 0.8 V,PASS
+sch_tb13_logic,2.5 V logic: input counted as high above,50.02 % of the supply,45 .. 55 % of the supply,PASS
+sch_tb13_logic,   counted as low below,49.76 % of the supply,45 .. 55 % of the supply,PASS
+sch_tb13_logic,   low level into the shift register,0.003655 V,<= 0.8 V,PASS
+sch_tb13_logic,3.3 V logic: input counted as high above,50.04 % of the supply,45 .. 55 % of the supply,PASS
+sch_tb13_logic,   counted as low below,49.78 % of the supply,45 .. 55 % of the supply,PASS
+sch_tb13_logic,   low level into the shift register,0.003655 V,<= 0.8 V,PASS
+sch_tb13_logic,5.0 V logic: input counted as high above,50.06 % of the supply,45 .. 55 % of the supply,PASS
+sch_tb13_logic,   counted as low below,49.8 % of the supply,45 .. 55 % of the supply,PASS
+sch_tb13_logic,   low level into the shift register,0.003655 V,<= 0.8 V,PASS
+sch_tb13_logic,0.8 V logic: slowest edge delay,0.7207 us,<= 5 us,PASS
+sch_tb13_logic,1.2 V logic: slowest edge delay,0.7199 us,<= 5 us,PASS
+sch_tb13_logic,1.8 V logic: slowest edge delay,0.7215 us,<= 5 us,PASS
+sch_tb13_logic,2.5 V logic: slowest edge delay,0.7199 us,<= 5 us,PASS
+sch_tb13_logic,3.3 V logic: slowest edge delay,0.7191 us,<= 5 us,PASS
+sch_tb13_logic,5.0 V logic: slowest edge delay,0.7184 us,<= 5 us,PASS
+sch_tb13_logic,"5.5 V on an input (outside the 0 to 5 V range, survives): current into the pin",0.01767 uA,<= 100 uA,PASS
+sch_tb13_logic,"   comparator pin (36 V allowed, whatever its supply is)",5.502 V,<= 5.6 V,PASS
+sch_tb13_logic,-0.5 V on an input: comparator pin,-0.4974 V,>= -0.6 V,PASS
+sch_tb13_logic,   current out of the pin,2.511 uA,<= 2000 uA,PASS
+sch_tb13_logic,   current through the 100 kohm if the comparator pin clamps at -0.3 V,2 uA,<= 50 uA,PASS
+sch_tb13_logic,"5 V on 1 of 16 inputs, instrument unpowered: current into each",0.005084 uA,<= 100 uA,PASS
+sch_tb13_logic,"   comparator pin: absolute voltage (36 V allowed with its supply at 0 V, no diode to the supply)",5 V,<= 5.3 V,PASS
+sch_tb13_logic,   +5VA lifted to,0 mV,<= 300 mV,PASS
+sch_tb13_logic,   +3V3A lifted to,0 mV,<= 300 mV,PASS
+sch_tb13_logic,"5 V on 4 of 16 inputs, instrument unpowered: current into each",0.00502 uA,<= 100 uA,PASS
+sch_tb13_logic,"   comparator pin: absolute voltage (36 V allowed with its supply at 0 V, no diode to the supply)",5 V,<= 5.3 V,PASS
+sch_tb13_logic,   +5VA lifted to,0 mV,<= 300 mV,PASS
+sch_tb13_logic,   +3V3A lifted to,0 mV,<= 300 mV,PASS
+sch_tb13_logic,"5 V on 16 of 16 inputs, instrument unpowered: current into each",0.00502 uA,<= 100 uA,PASS
+sch_tb13_logic,"   comparator pin: absolute voltage (36 V allowed with its supply at 0 V, no diode to the supply)",5 V,<= 5.3 V,PASS
+sch_tb13_logic,   +5VA lifted to,0 mV,<= 300 mV,PASS
+sch_tb13_logic,   +3V3A lifted to,0 mV,<= 300 mV,PASS
+sch_tb13_logic,"Pattern test of rule 13, channel on at 3.3 V, six words and their complements with 0 and 3.3 V: words that do not arrive inverted within 10 us",0 ,<= 0 ,PASS
+sch_tb13_logic,"   distance of both levels at the comparator from the threshold, least",1.648 V,>= 1 V,PASS
+sch_tb13_logic,"   the same with the channel off, threshold 0 V: distance of the low level (the comparator is only specified from 9 mV on, so the test needs a channel that is on)",2.473 mV,<= 9 mV,PASS
+sch_tb13_logic,Limits of the comparator pin with 5 V logic: highest voltage,5 V,<= 5.3 V,PASS

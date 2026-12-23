@@ -1,0 +1,44 @@
+    r130: VIN moves by 0.150 V, 0.079 A rms in C247 (21 % of its rating), 0.001 W in 0.12 ohm, heat in C247 0.2 % of the rated one
+    r990: VIN moves by 0.150 V, 0.219 A rms in C247 (77 % of its rating), 0.006 W in 0.12 ohm, heat in C247 0.8 % of the rated one
+    r1000: VIN moves by 0.150 V, 0.220 A rms in C247 (22 % of its rating), 0.006 W in 0.12 ohm, heat in C247 0.8 % of the rated one
+    r3000: VIN moves by 0.150 V, 0.380 A rms in C247 (39 % of its rating), 0.017 W in 0.12 ohm, heat in C247 1.7 % of the rated one
+    r9900: VIN moves by 0.150 V, 0.561 A rms in C247 (59 % of its rating), 0.038 W in 0.12 ohm, heat in C247 3.7 % of the rated one
+    r10000: VIN moves by 0.150 V, 0.562 A rms in C247 (27 % of its rating), 0.038 W in 0.12 ohm, heat in C247 3.8 % of the rated one
+    r30000: VIN moves by 0.149 V, 0.603 A rms in C247 (29 % of its rating), 0.044 W in 0.12 ohm, heat in C247 4.3 % of the rated one
+    r90000: VIN moves by 0.149 V, 0.594 A rms in C247 (28 % of its rating), 0.042 W in 0.12 ohm, heat in C247 4.2 % of the rated one
+    r10: VIN moves by 0.800 V, 0.106 A rms in C247 (30 % of its rating), 0.001 W in 0.12 ohm, heat in C247 0.4 % of the rated one
+    l130_100: VIN moves by 0.120 V, 0.056 A rms in C247 (17 % of its rating), 0.000 W in 0.12 ohm, heat in C247 0.1 % of the rated one
+    l300_100: VIN moves by 0.120 V, 0.086 A rms in C247 (27 % of its rating), 0.001 W in 0.12 ohm, heat in C247 0.2 % of the rated one
+    l990_100: VIN moves by 0.121 V, 0.156 A rms in C247 (60 % of its rating), 0.003 W in 0.12 ohm, heat in C247 0.4 % of the rated one
+    both990: VIN moves by 0.150 V, 0.184 A rms in C247 (74 % of its rating), 0.004 W in 0.12 ohm, heat in C247 0.6 % of the rated one
+    l1000_100_1: VIN moves by 0.122 V, 0.159 A rms in C247 (16 % of its rating), 0.003 W in 0.12 ohm, heat in C247 0.4 % of the rated one
+    l1000_100_10: VIN moves by 0.120 V, 0.157 A rms in C247 (16 % of its rating), 0.003 W in 0.12 ohm, heat in C247 0.4 % of the rated one
+    l1000_1000_1: VIN moves by 0.840 V, 0.463 A rms in C247 (52 % of its rating), 0.026 W in 0.12 ohm, heat in C247 5.7 % of the rated one
+    l1000_1000_10: VIN moves by 0.824 V, 0.453 A rms in C247 (51 % of its rating), 0.025 W in 0.12 ohm, heat in C247 5.5 % of the rated one
+    l3000_100_1: VIN moves by 0.124 V, 0.268 A rms in C247 (27 % of its rating), 0.009 W in 0.12 ohm, heat in C247 0.9 % of the rated one
+    l3000_100_10: VIN moves by 0.117 V, 0.264 A rms in C247 (27 % of its rating), 0.008 W in 0.12 ohm, heat in C247 0.8 % of the rated one
+    l3000_1000_1: VIN moves by 0.404 V, 0.498 A rms in C247 (55 % of its rating), 0.030 W in 0.12 ohm, heat in C247 2.9 % of the rated one
+    l3000_1000_10: VIN moves by 0.391 V, 0.483 A rms in C247 (54 % of its rating), 0.028 W in 0.12 ohm, heat in C247 2.8 % of the rated one
+    l10000_100_1: VIN moves by 0.140 V, 0.390 A rms in C247 (19 % of its rating), 0.018 W in 0.12 ohm, heat in C247 1.8 % of the rated one
+    l10000_100_10: VIN moves by 0.128 V, 0.381 A rms in C247 (19 % of its rating), 0.017 W in 0.12 ohm, heat in C247 1.7 % of the rated one
+    l10000_1000_1: VIN moves by 0.216 V, 0.486 A rms in C247 (24 % of its rating), 0.028 W in 0.12 ohm, heat in C247 2.8 % of the rated one
+    l10000_1000_10: VIN moves by 0.206 V, 0.467 A rms in C247 (23 % of its rating), 0.026 W in 0.12 ohm, heat in C247 2.6 % of the rated one
+    l90000_100_1: VIN moves by 0.118 V, 0.343 A rms in C247 (17 % of its rating), 0.014 W in 0.12 ohm, heat in C247 1.4 % of the rated one
+    l90000_100_10: VIN moves by 0.085 V, 0.231 A rms in C247 (11 % of its rating), 0.006 W in 0.12 ohm, heat in C247 0.6 % of the rated one
+    l90000_1000_1: VIN moves by 0.116 V, 0.324 A rms in C247 (16 % of its rating), 0.013 W in 0.12 ohm, heat in C247 1.2 % of the rated one
+    l90000_1000_10: VIN moves by 0.082 V, 0.222 A rms in C247 (11 % of its rating), 0.006 W in 0.12 ohm, heat in C247 0.6 % of the rated one
+    soft990: VIN moves by 0.550 V, 0.359 A rms in C247 (210 % of its rating), 0.015 W in 0.12 ohm, heat in C247 3.3 % of the rated one
+    bad: VIN moves by 3.799 V, 5.662 A rms in C247 (600 % of its rating), 3.847 W in 0.12 ohm, heat in C247 446.0 % of the rated one
+PASS  VIN moves by 0.15 V peak to peak at the socket, square, 130 Hz to 90 kHz, C247 20 % larger: highest current in C247 as a share of its rating, harmonic by harmonic: 77.16 %  (limit <= 100 %)
+PASS     highest power in R284 (2 W): 0.0437 W  (limit <= 1 W)
+PASS     0.8 V at 10 Hz, with the factor for 120 Hz, the lowest that the maker gives: share of the rating: 30.1 %  (limit <= 100 %)
+PASS  Load pulses of 0 and 1.2 A, 130 to 990 Hz, supply and lead of 0.1 ohm, once with 30 mV of ripple in step: VIN moves by: 0.15 V  (limit <= 0.16 V)
+PASS     highest current in C247 as a share of its rating: 74.47 %  (limit <= 100 %)
+PASS  Load pulses of 0 and 1.2 A, 1 to 90 kHz, supply of 0.1 and 1 ohm, 1 and 10 uF at the load: highest current in C247 as a share of its rating: 55.2 %  (limit <= 100 %)
+PASS     highest RMS current in C247: 0.4976 A  (limit <= 0.87 A)
+PASS     highest power in R284 (2 W): 0.02972 W  (limit <= 1 W)
+PASS  Not allowed: load pulses of 1.2 A at 990 Hz from a supply of 0.5 ohm: current in C247 as a share of its rating: 209.9 %  (limit <= 400 %)
+PASS     VIN moves by: 0.5497 V  (limit >= 0.3 V)
+PASS     heat in C247, estimated with its loss factor, as a share of what the rated ripple current makes: 3.286 %  (limit <= 20 %)
+PASS  Not allowed: a supply that switches between 1 and 4.8 V at 2 kHz: power in R284 (2 W): 3.847 W  (limit <= 6 W)
+PASS     RMS current in C247 (0.87 A allowed): 5.662 A  (limit <= 10 A)

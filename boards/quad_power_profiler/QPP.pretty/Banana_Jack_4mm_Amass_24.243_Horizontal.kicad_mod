@@ -1,0 +1,208 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "Banana_Jack_4mm_Amass_24.243_Horizontal"
+		(layer "F.Cu")
+		(descr "4 mm angled socket Amass 24.243.x, two 1.2 mm leads of one contact 15.7 mm apart, body 24 mm long, plug side at the round collar")
+		(tags "banana jack 4mm socket horizontal")
+		(property "Reference" "REF**"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "c5f1d6d5-94c9-4815-a5a5-cb75324df362")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Banana_Jack_4mm_Amass_24.243_Horizontal"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "7277c343-8d9f-41b7-96ad-d0fedcb52267")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5102d05b-f78b-4b6e-9dc1-5aa23c7e955b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "525fc415-0d8d-44f2-a5dc-a7d43090151f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "24.243.3"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "293bd405-6068-4d89-9803-0cf1d56e3abb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C7437323"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8bb2d724-fe5f-41d3-b217-c2a5c4c9c24d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Manufacturer" "Amass"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7f9e5e68-6185-451f-9da4-9a5b2feee928")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Field0" ""
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(uuid "ad75d266-bc9d-43c2-99d6-40ec42769afd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property ki_fp_filters "Connector*:*_1x??_*")
+		(attr exclude_from_sim)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -11.36 -6.11)
+			(end 9.77 -6.11)
+			(stroke
+				(width 0.15)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "5eff564f-87c2-4b3a-85b5-be4cd8d1d4f1")
+		)
+		(fp_line
+			(start -11.36 6.11)
+			(end -11.36 -6.11)
+			(stroke
+				(width 0.15)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "a8db3663-71a2-4ca6-b596-7a2c4a5f2561")
+		)
+		(fp_line
+			(start 9.77 6.11)
+			(end -11.36 6.11)
+			(stroke
+				(width 0.15)
+				(type default)
+			)
+			(layer "F.SilkS")
+			(uuid "83992d58-1cc4-4682-a32c-646593c74dbd")
+		)
+		(fp_rect
+			(start -11.75 6.5)
+			(end 13.25 -6.5)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "f5134645-7bad-4266-b33b-5047c839d3e3")
+		)
+		(fp_rect
+			(start -11.25 6)
+			(end 10.17 -6)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "8cbb880f-eb24-4f0d-91f9-82a6e6ca272a")
+		)
+		(fp_rect
+			(start 10.17 4.75)
+			(end 12.75 -4.75)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "06544d25-988a-4c2c-b865-54c70ff202db")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "6a42e11a-74f2-40bc-a925-f758bd6eed7d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "1" thru_hole circle
+			(at -7.85 0)
+			(size 3 3)
+			(drill 2)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(uuid "62d58ca5-a34e-4aa5-9911-cc3d7438d05f")
+		)
+		(pad "1" thru_hole circle
+			(at 7.85 0)
+			(size 3 3)
+			(drill 2)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(uuid "ba78da40-5059-4b21-bbd6-68f6e81b7139")
+		)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/3d/Banana_Jack_4mm_Yellow.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+)

@@ -1,0 +1,26 @@
+{
+  "kind": "pcb",
+  "name": "Main board",
+  "source": "quad_power_profiler.kicad_pcb",
+  "qty": 5,
+  "options": {
+    "layers": 4,
+    "thickness_mm": 1.6,
+    "color": "green",
+    "finish": "enig",
+    "copper_oz": 1
+  },
+  "features": {
+    "width_mm": 238.0,
+    "height_mm": 135.0,
+    "min_drill_mm": 0.3
+  },
+  "notes": [
+    "Comes assembled, top side only, 1084 parts on 146 BOM lines: mfg/quad_power_profiler/bom.csv and positions.csv (made by plan/make_fab.sh).",
+    "U1101 (NRF54LM20A-QGAA-R7) is customer or distributor supplied: the fab's stock is 0. Do not substitute.",
+    "U1101 has nine 0.30 mm vias in its exposed ground pad (x 215.415, 216.600, 217.785 by y 39.415, 40.600, 41.785 in the board file, back side covered with solder mask). Fill and cap these nine, or confirm the open vias with this paste pattern (16 windows, 62 % coverage) in writing and X-ray the joint on the first board.",
+    "C247, C347, C447 and C547 are polarized: plus (pad 1, marked + on the board) is the pad nearest the front sockets. Check it in the placement preview.",
+    "The 4 mm jacks (J1001-J1018) and the 2x6 headers (J1004, J1009, J1014, J1019) are through-hole parts on the top side.",
+    "The board is drawn for the fab's standard 4-layer 1.6 mm build: 0.035 mm outer copper, 0.2104 mm prepreg (4.4), 0.0152 mm inner copper, 1.065 mm core (4.6). The USB pair is 91 ohm differential on it. The order options cannot name a build or impedance control."
+  ]
+}

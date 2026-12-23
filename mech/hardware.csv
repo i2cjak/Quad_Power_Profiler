@@ -1,0 +1,7 @@
+Qty per instrument,Description,Manufacturer,MPN,Source,Source part number,Unit price,Currency,Price quantity,Stock seen 2026-12-22,Note
+7,"Standoff M3, 6 mm, hex 5.5, stud and thread",Würth Elektronik,971060321,DigiKey,732-10384-ND,0.33,USD,1,12085,Between board and base plate
+7,"Countersunk screw M3x6, ISO 10642, A2 black",Accu,SSK-M3-6-A2-BL,Accu,SSK-M3-6-A2-BL,,,,,Any M3x6 ISO 10642 screw fits
+4,"Rubber foot 12.7 x 3.5 mm, black",3M,SJ-5012 (BLACK),Mouser,517-SJ-5012BK,0.197,CAD,56,865200,Smallest quantity 56
+11,"Light pipe 3 mm, flush",Dialight,515-1301-0500F,Mouser,645-515-1301-0500F,0.871,CAD,10,4822,"Second source Bivar PLP2-500 (Mouser 749-PLP2-500, 35371 in stock)"
+1,"Gap pad sheet 100 x 100 x 1.5 mm, 3.0 W/mK",t-Global,TG-A3500F-100-100-1.5,DigiKey,1168-TG-A3500F-100-100-1.5-ND,9.55,USD,1,24,Cut 4 pads 6.5 x 7.7 mm (pass FETs Q201/Q202 to Q501/Q502) and 2 pads 54 x 8 mm (resistor banks), cut through on both sides of R601 and R701; places in ENCLOSURE.md
+1,"Gap pad 1.0 mm, 3.0 W/mK, only if needed: 2 pieces of 3.9 x 8 mm (X x Y), cut from any small sheet",t-Global,TG-A3500F 1.0 mm (any pad of 1.0 mm and 3 W/mK fits),,,,,,,"For R601 and R701, when one of them stands more than 0.75 mm above the board (ENCLOSURE.md, assembly step 1)"

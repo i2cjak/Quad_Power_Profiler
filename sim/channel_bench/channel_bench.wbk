@@ -1,0 +1,43 @@
+{
+  "custom_cursors": 2,
+  "tabs": [
+    {
+      "analysis": "TRAN",
+      "commands": [
+        ".tran 1u 22m 0 0.5u uic",
+        ".kicad adjustpaths",
+        ".save all",
+        ".probe alli"
+      ],
+      "measurements": [],
+      "traces": [
+        {
+          "signal": "V(/VOUT)",
+          "trace_type": 257
+        },
+        {
+          "signal": "V(/INA)",
+          "trace_type": 257
+        },
+        {
+          "signal": "V(/R2_N)",
+          "trace_type": 257
+        },
+        {
+          "signal": "V(/R3_N)",
+          "trace_type": 257
+        },
+        {
+          "signal": "V(/R4_N)",
+          "trace_type": 257
+        },
+        {
+          "signal": "V(/R5_N)",
+          "trace_type": 257
+        }
+      ]
+    }
+  ],
+  "user_defined_signals": [],
+  "version": 8
+}

@@ -1,0 +1,19 @@
+testbench,check,result,limit,verdict
+sch_tb23_supply_lead,"Least resistance that is allowed (20 mohm and 15 mohm per uH), leads of 0.1 to 5 uH, 0.1 to 470 uF at the load, damping parts nominal and at the ends of their tolerances, steps from 0 and 0.8 V and outage of 300 us, 726 cases: highest output voltage at 5 V (at 176 uF, 0.12 ohm, 5 uH, 95 mohm, load 47 uF, 0.01 A, s0)",5.688 V,<= 6 V,PASS
+sch_tb23_supply_lead,   highest voltage at the VIN terminal,7.355 V,<= 12 V,PASS
+sch_tb23_supply_lead,   highest current from the supply,72.19 A,<= 100 A,PASS
+sch_tb23_supply_lead,   highest voltage at the detector inputs (5.5 V allowed),5.319 V,<= 5.5 V,PASS
+sch_tb23_supply_lead,   the same with the damping parts at their nominal values,5.361 V,<= 5.8 V,PASS
+sch_tb23_supply_lead,"   around the worst cases: outages of 20, 100 and 1000 us, step from 3.3 V, capacitors at VREG without voltage derating, load capacitor of 2 mohm, other load currents, capacitors in between, 40 mohm more in the lead, 108 cases: highest output voltage at 5 V (at 176 uF, 0.12 ohm, 3 uH, 65 mohm, load 47 uF, 0.01 A, s0)",5.705 V,<= 6 V,PASS
+sch_tb23_supply_lead,   highest voltage at the VIN terminal,5.715 V,<= 12 V,PASS
+sch_tb23_supply_lead,   highest current from the supply,66.44 A,<= 100 A,PASS
+sch_tb23_supply_lead,   highest voltage at the detector inputs (5.5 V allowed),5.319 V,<= 5.5 V,PASS
+sch_tb23_supply_lead,   the four worst cases with a quarter of the time step: change of the highest output,1.273 mV,<= 20 mV,PASS
+sch_tb23_supply_lead,"Outside of the condition: only 10 mohm and 10 mohm per uH, 64 cases: highest output voltage at 5 V (at 176 uF, 0.15 ohm, 0.1 uH, 11 mohm, load 3.3 uF, 0.3 A, b300)",6.12 V,<= 6.5 V,PASS
+sch_tb23_supply_lead,   highest voltage at the VIN terminal,6.179 V,<= 12 V,PASS
+sch_tb23_supply_lead,   highest current from the supply,67.76 A,<= 100 A,PASS
+sch_tb23_supply_lead,   highest voltage at the detector inputs (5.5 V allowed),5.342 V,<= 5.5 V,PASS
+sch_tb23_supply_lead,"Outside of the condition: 5 uH and only 10 mohm in all, 11 cases: highest output voltage at 5 V (at 176 uF, 0.12 ohm, 5 uH, 10 mohm, load 22 uF, 0.01 A, s0.8)",6.801 V,<= 7 V,PASS
+sch_tb23_supply_lead,   highest voltage at the VIN terminal,8.286 V,<= 12 V,PASS
+sch_tb23_supply_lead,   highest current from the supply,31.02 A,<= 100 A,PASS
+sch_tb23_supply_lead,   highest voltage at the detector inputs (5.5 V allowed),5.309 V,<= 5.5 V,PASS

@@ -1,0 +1,78 @@
+testbench,check,result,limit,verdict
+sch_tb12_power,Peak current from the 5 V port when the cable is plugged in,0.4063 A,<= 1.5 A,PASS
+sch_tb12_power,"Steady current from a 5 V port, channels off",0.2354 A,<= 0.5 A,PASS
+sch_tb12_power,"Peak current during the 5 V to 15 V step, fastest slope allowed by USB-PD (30 mV/us), capacitors at nominal value",5.303 A,<= 6 A,PASS
+sch_tb12_power,"   capacitors behind the port at nominal value (USB-PD allows a sink 100 uF, which the source has to charge during the step)",81.5 uF,<= 100 uF,PASS
+sch_tb12_power,   same with a 3 mV/us charger and capacitors reduced by DC bias,0.7458 A,<= 3 A,PASS
+sch_tb12_power,VSYS with all channels at full power,14.74 V,14.2 .. 15 V,PASS
+sch_tb12_power,Port current with all channels at full power (3 A contract),2.128 A,<= 2.7 A,PASS
+sch_tb12_power,"   same from a charger that gives only 14.25 V, 0.25 ohm of cable",2.299 A,<= 2.7 A,PASS
+sch_tb12_power,      VSYS then,13.58 V,>= 13.4 V,PASS
+sch_tb12_power,      +12VA then (its regulator may be in dropout; the supervisor trips at 10.40 V),11.88 V,>= 11.4 V,PASS
+sch_tb12_power,Loss in the input FET at full power,0.1799 W,<= 0.4 W,PASS
+sch_tb12_power,+6V at full load,6.014 V,5.76 .. 6.24 V,PASS
+sch_tb12_power,"   highest value during start-up, 5 V to 15 V step and load step",6.609 V,<= 8 V,PASS
+sch_tb12_power,+5VA at full load,5.004 V,4.95 .. 5.05 V,PASS
+sch_tb12_power,"   highest value during start-up, 5 V to 15 V step and load step",5.004 V,<= 5.3 V,PASS
+sch_tb12_power,+3V3A at full load,3.309 V,3.267 .. 3.333 V,PASS
+sch_tb12_power,"   highest value during start-up, 5 V to 15 V step and load step",3.309 V,<= 3.498 V,PASS
+sch_tb12_power,+3V3 at full load,3.309 V,3.267 .. 3.333 V,PASS
+sch_tb12_power,"   highest value during start-up, 5 V to 15 V step and load step",3.309 V,<= 3.498 V,PASS
+sch_tb12_power,+12VA at full load,12.01 V,11.64 .. 12.36 V,PASS
+sch_tb12_power,"   highest value during start-up, 5 V to 15 V step and load step",12.01 V,<= 12.72 V,PASS
+sch_tb12_power,Lowest +6V during the 5 V to 15 V step and channel load step,6.014 V,>= 4.2 V,PASS
+sch_tb12_power,Lowest +5VA after 90 ms,5.004 V,>= 4.9 V,PASS
+sch_tb12_power,MCU rail up after plugging in,19.13 ms,<= 50 ms,PASS
+sch_tb12_power,"MCU rail on a 5 V port, before any PD contract",3.309 V,3.2 .. 3.4 V,PASS
+sch_tb12_power,"Every start-up and unplug case, one with the capacitors of +5VA 20 % low and those of +3V3A 10 % high: +3V3A above +5VA (worst case: un_idle_tol)",188.1 mV,<= 250 mV,PASS
+sch_tb12_power,   +3V3A above the MCU rail (worst case: low_vbus),246.5 mV,<= 300 mV,PASS
+sch_tb12_power,   ANA_PG above the MCU rail (worst case: un_full),20.52 mV,<= 300 mV,PASS
+sch_tb12_power,   converter reference above +5VA (300 mV allowed) (worst case: un_375_host),70.47 mV,<= 250 mV,PASS
+sch_tb12_power,   MCU pin behind the 12 V control return above the MCU rail (worst case: full),0.334 mV,<= 300 mV,PASS
+sch_tb12_power,"   MCU pins SCL and SDA above the MCU rail (300 mV allowed), clamp D1103 (worst case: low_vbus)",130.9 mV,<= 250 mV,PASS
+sch_tb12_power,   DAC side of the I2C bus above +5VA (worst case: un_idle_tol),0.6231 mV,<= 300 mV,PASS
+sch_tb12_power,"At 0 C, also with those capacitors: +3V3A above +5VA (converters and regulator allow 300 mV) (worst case: cold_un_idle_host_tol)",208.6 mV,<= 250 mV,PASS
+sch_tb12_power,   converter reference above +5VA (300 mV allowed) (worst case: cold_un_idle_host_tol),78.99 mV,<= 250 mV,PASS
+sch_tb12_power,"   +3V3A above the MCU rail (only the 5.5 V tolerant input of U1104 sees it, the MCU pins on that rail are clamped) (worst case: cold)",330.5 mV,<= 400 mV,PASS
+sch_tb12_power,   MCU pin behind the 12 V control return above the MCU rail (worst case: cold),0.3526 mV,<= 300 mV,PASS
+sch_tb12_power,"   MCU pins SCL and SDA above the MCU rail (300 mV allowed), clamp D1103 (worst case: cold)",190.2 mV,<= 250 mV,PASS
+sch_tb12_power,"Port that only gave 5 V or 4.75 V, unplugged, sinking slowly or put back after 12 ms, 0 and 60 C, regulator with 2 V and 2.5 V of dropout: converter reference above +5VA (300 mV allowed) (worst case: p5_slow)",102.1 mV,<= 250 mV,PASS
+sch_tb12_power,   +3V3A above +5VA (worst case: p5_worst),208.6 mV,<= 250 mV,PASS
+sch_tb12_power,"15 V port that sinks slowly to zero, within 0.2 s, 0 C, those capacitors, regulator with 2.5 V of dropout: converter reference above +5VA (300 mV allowed) (worst case: p15_slow)",102.7 mV,<= 250 mV,PASS
+sch_tb12_power,   +3V3A above +5VA (worst case: p15_slow),208.6 mV,<= 250 mV,PASS
+sch_tb12_power,"   reference clamp U814: lower input under the end of its common-mode range while +5VA falls from 4.5 to 2.5 V, every case (worst: p5_slow)",302 mV,>= 300 mV,PASS
+sch_tb12_power,   highest supply of the clamp (its parts stand 25 V),11.71 V,<= 16 V,PASS
+sch_tb12_power,"+12VA above VSYS after an unplug, back-bias of the 12 V regulator (worst case: cold_un_full)",0.606 V,<= 5 V,PASS
+sch_tb12_power,"Supervisor: time ANA_PG says good while an analog rail is bad, all cases (worst: slow)",0.3289 ms,<= 0.5 ms,PASS
+sch_tb12_power,"   time the clock buffer stays enabled when an analog rail goes bad, +5VA below the 4.5 V of the converters included (worst: un_idle_tol)",0 us,<= 1 us,PASS
+sch_tb12_power,"   plugging in: single pulse of the clock buffer when the supervisor wakes, MCU still in reset (worst: un_full)",2.124 us,<= 5 us,PASS
+sch_tb12_power,      highest +12VA during it (the gate drivers need 3.9 V),3.436 V,<= 3.9 V,PASS
+sch_tb12_power,"      highest MCU rail during it (reset ends at firmware start, tens of ms later)",2.002 V,<= 2.2 V,PASS
+sch_tb12_power,"   +5VA when the clock buffer is off after unplugging at full load, 1 us for its outputs added, lowest",5.004 V,>= 4.55 V,PASS
+sch_tb12_power,   ANA_PG high after plugging in,60.09 ms,<= 100 ms,PASS
+sch_tb12_power,   ANA_PG with all channels at full power,3.306 V,3.1 .. 3.4 V,PASS
+sch_tb12_power,   cable pulled at full load: ANA_PG falls after,0.1999 ms,<= 300 ms,PASS
+sch_tb12_power,   cable pulled at idle: ANA_PG falls after,11.8 ms,<= 300 ms,PASS
+sch_tb12_power,Supply dip of 15 ms with a host connected: lowest +12VA,3.61 V,<= 10 V,PASS
+sch_tb12_power,   lowest MCU rail,3.309 V,>= 3 V,PASS
+sch_tb12_power,"   rails good again, MC_OE still high: ANA_PG held low, highest value",0.001391 V,<= 0.8 V,PASS
+sch_tb12_power,"   PG_N keeps the drivers off, lowest value",3.285 V,>= 2.3 V,PASS
+sch_tb12_power,   ANA_PG after firmware took MC_OE low once,3.306 V,>= 3 V,PASS
+sch_tb12_power,   drivers enabled again: PG_N,0.001728 V,<= 0.4 V,PASS
+sch_tb12_power,"Power port only, hot diodes, data port open: voltage on its VBUS pin",500.3 mV,<= 800 mV,PASS
+sch_tb12_power,"Power port only, hot diodes, host present but off: current pushed into it",50.09 uA,<= 100 uA,PASS
+sch_tb12_power,   MCU rail,3.309 V,3.2 .. 3.4 V,PASS
+sch_tb12_power,Data port only (4.4 V at the pin): MCU rail,3.309 V,3.2 .. 3.4 V,PASS
+sch_tb12_power,   +5VA lifted through the diode,0.07632 mV,<= 100 mV,PASS
+sch_tb12_power,   +3V3A lifted,57.85 mV,<= 100 mV,PASS
+sch_tb12_power,   current from the host (60 mA MCU load; D1204 is rated 150 mA),60.47 mA,<= 100 mA,PASS
+sch_tb12_power,Charger unplugged while the host is connected: lowest MCU rail,3.309 V,>= 3 V,PASS
+sch_tb12_power,Both ports connected: current drawn from the host,0.5 mA,<= 2 mA,PASS
+sch_tb12_power,+12VA load with every IC at its data-sheet maximum and every 12 V control line on,101 mA,<= 120 mA,PASS
+sch_tb12_power,"   heat in the 12 V regulator at 120 mA, 15.75 V in, 11.4 V out, 6 mA ground current",616.5 mW,<= 650 mW,PASS
+sch_tb12_power,"Charger at 14.25 V, 0.25 ohm of cable, full load, and a 12 V regulator that needs 2.5 V: +12VA",11.06 V,>= 10.95 V,PASS
+sch_tb12_power,"   ANA_PG stays good, lowest",3.306 V,>= 3 V,PASS
+sch_tb12_power,"   PG_N stays low, highest",0.001728 V,<= 0.4 V,PASS
+sch_tb12_power,   the same with a supervisor that trips as early as its tolerances allow: distance of +12VA to its trip level,24.52 mV at the comparator,>= 10 mV at the comparator,PASS
+sch_tb12_power,"      PG_N stays low, highest",0.001745 V,<= 0.4 V,PASS
+sch_tb12_power,"   0.1 V less at the charger than it may give, 1 ohm of cable: the supervisor shuts the channels off cleanly, changes of PG_N after the load came",1 ,<= 1 ,PASS

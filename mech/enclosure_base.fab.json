@@ -1,0 +1,15 @@
+{
+  "kind": "cnc",
+  "name": "Enclosure base plate",
+  "source": "enclosure_base.step",
+  "qty": 1,
+  "options": { "material": "aluminum_6061", "finish": "bead_blast_anodize", "tolerance": "0.1" },
+  "features": { "volume_cm3": 119.187, "area_cm2": 725.89, "size_x_mm": 248.0, "size_y_mm": 142.5, "size_z_mm": 3.5 },
+  "notes": [
+    "Aluminium 6061-T6. Break sharp edges 0.2 mm max. Flatness 0.2 mm.",
+    "Finish: bead blast (glass, about 120 grit), then type II anodize, dark charcoal, in one batch with the shell. Dimensions apply after finishing.",
+    "Seven through holes diameter 3.4 mm with a 90 degree countersink, diameter 6.8 mm, for M3 countersunk screws. The holes have no threads.",
+    "Mask from anodize: the countersinks of the three rear holes (x 4, 72.5 and 234 mm, y 131 mm), so that the screws ground the plate.",
+    "Laser engraving after anodize, natural silver: enclosure_legend_bottom.dxf, in model coordinates, mm, seen from below (-x and y)."
+  ]
+}

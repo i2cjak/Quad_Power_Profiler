@@ -1,0 +1,76 @@
+lowest phase margin at (0.8, 0.008, 0.00047, 5) (np.float64(813.5056536479951), np.float64(48.0541536139157), np.float64(47.335478563045626)) ; lowest gain margin at (5.0, 1.0, 1e-06, 5) (np.float64(97485.78036489869), np.float64(64.30377167866106), np.float64(18.21844670751216))
+PASS  Lowest phase margin over 120 cases (0.8-5 V, 1 uA-1 A, 1 nF-470 uF, all ranges): 48.05 deg  (limit >= 30 deg)
+PASS     in steady ranges only (range 5 carrying at least 60 mA): 60.98 deg  (limit >= 45 deg)
+PASS  Lowest gain margin over the same cases: 18.22 dB  (limit >= 6 dB)
+TI (0.8, 1e-06, 1e-09, 1): crossover 5.82 kHz, phase margin 84.7 deg; compact model 5.85 kHz, 85.2 deg
+TI (0.8, 1e-06, 1e-05, 1): crossover 5.74 kHz, phase margin 85.6 deg; compact model 5.76 kHz, 86.2 deg
+TI (0.8, 1e-06, 0.00047, 1): crossover 5.74 kHz, phase margin 85.7 deg; compact model 5.76 kHz, 86.2 deg
+TI (0.8, 0.005, 1e-09, 3): crossover 10.54 kHz, phase margin 84.5 deg; compact model 10.61 kHz, 84.9 deg
+TI (0.8, 0.005, 1e-05, 3): crossover 9.54 kHz, phase margin 93.0 deg; compact model 9.59 kHz, 93.4 deg
+TI (0.8, 0.005, 0.00047, 3): crossover 9.84 kHz, phase margin 93.8 deg; compact model 9.89 kHz, 94.2 deg
+TI (0.8, 0.06, 1e-09, 4): crossover 37.43 kHz, phase margin 66.2 deg; compact model 37.44 kHz, 66.8 deg
+TI (0.8, 0.06, 1e-05, 4): crossover 28.92 kHz, phase margin 82.9 deg; compact model 28.93 kHz, 83.5 deg
+TI (0.8, 0.06, 0.00047, 4): crossover 29.25 kHz, phase margin 98.6 deg; compact model 29.18 kHz, 99.4 deg
+TI (0.8, 0.008, 1e-09, 5): crossover 12.80 kHz, phase margin 83.0 deg; compact model 12.89 kHz, 83.4 deg
+TI (0.8, 0.008, 1e-05, 5): crossover 8.16 kHz, phase margin 86.3 deg; compact model 8.21 kHz, 86.7 deg
+TI (0.8, 0.008, 0.00047, 5): crossover 0.81 kHz, phase margin 47.6 deg; compact model 0.81 kHz, 48.1 deg
+TI (0.8, 1.0, 1e-09, 5): crossover 96.09 kHz, phase margin 67.6 deg; compact model 95.12 kHz, 69.4 deg
+TI (0.8, 1.0, 1e-05, 5): crossover 78.43 kHz, phase margin 69.0 deg; compact model 77.90 kHz, 70.4 deg
+TI (0.8, 1.0, 0.00047, 5): crossover 37.14 kHz, phase margin 121.0 deg; compact model 36.97 kHz, 121.6 deg
+TI (3.3, 1e-06, 1e-09, 1): crossover 18.84 kHz, phase margin 77.8 deg; compact model 18.92 kHz, 78.2 deg
+TI (3.3, 1e-06, 1e-05, 1): crossover 18.83 kHz, phase margin 78.0 deg; compact model 18.92 kHz, 78.4 deg
+TI (3.3, 1e-06, 0.00047, 1): crossover 18.83 kHz, phase margin 78.0 deg; compact model 18.92 kHz, 78.4 deg
+TI (3.3, 0.005, 1e-09, 3): crossover 21.99 kHz, phase margin 75.1 deg; compact model 22.11 kHz, 75.4 deg
+TI (3.3, 0.005, 1e-05, 3): crossover 21.28 kHz, phase margin 79.9 deg; compact model 21.39 kHz, 80.3 deg
+TI (3.3, 0.005, 0.00047, 3): crossover 21.43 kHz, phase margin 79.9 deg; compact model 21.53 kHz, 80.3 deg
+TI (3.3, 0.06, 1e-09, 4): crossover 42.27 kHz, phase margin 63.2 deg; compact model 42.26 kHz, 64.0 deg
+TI (3.3, 0.06, 1e-05, 4): crossover 33.40 kHz, phase margin 80.4 deg; compact model 33.40 kHz, 81.0 deg
+TI (3.3, 0.06, 0.00047, 4): crossover 34.57 kHz, phase margin 92.0 deg; compact model 34.51 kHz, 92.8 deg
+TI (3.3, 0.008, 1e-09, 5): crossover 23.51 kHz, phase margin 73.9 deg; compact model 23.64 kHz, 74.3 deg
+TI (3.3, 0.008, 1e-05, 5): crossover 15.62 kHz, phase margin 81.6 deg; compact model 15.72 kHz, 82.0 deg
+TI (3.3, 0.008, 0.00047, 5): crossover 1.26 kHz, phase margin 65.9 deg; compact model 1.26 kHz, 66.2 deg
+TI (3.3, 1.0, 1e-09, 5): crossover 100.25 kHz, phase margin 63.4 deg; compact model 99.23 kHz, 65.2 deg
+TI (3.3, 1.0, 1e-05, 5): crossover 79.59 kHz, phase margin 66.1 deg; compact model 79.12 kHz, 67.4 deg
+TI (3.3, 1.0, 0.00047, 5): crossover 38.70 kHz, phase margin 119.7 deg; compact model 38.57 kHz, 120.4 deg
+TI (5.0, 1e-06, 1e-09, 1): crossover 25.18 kHz, phase margin 72.8 deg; compact model 25.26 kHz, 73.3 deg
+TI (5.0, 1e-06, 1e-05, 1): crossover 25.19 kHz, phase margin 72.9 deg; compact model 25.26 kHz, 73.3 deg
+TI (5.0, 1e-06, 0.00047, 1): crossover 25.19 kHz, phase margin 72.9 deg; compact model 25.26 kHz, 73.3 deg
+TI (5.0, 0.005, 1e-09, 3): crossover 27.68 kHz, phase margin 70.8 deg; compact model 27.79 kHz, 71.3 deg
+TI (5.0, 0.005, 1e-05, 3): crossover 27.05 kHz, phase margin 74.7 deg; compact model 27.15 kHz, 75.2 deg
+TI (5.0, 0.005, 0.00047, 3): crossover 27.16 kHz, phase margin 74.7 deg; compact model 27.26 kHz, 75.2 deg
+TI (5.0, 0.06, 1e-09, 4): crossover 45.04 kHz, phase margin 62.1 deg; compact model 45.02 kHz, 62.9 deg
+TI (5.0, 0.06, 1e-05, 4): crossover 36.16 kHz, phase margin 79.0 deg; compact model 36.15 kHz, 79.6 deg
+TI (5.0, 0.06, 0.00047, 4): crossover 37.60 kHz, phase margin 88.7 deg; compact model 37.55 kHz, 89.6 deg
+TI (5.0, 0.008, 1e-09, 5): crossover 28.91 kHz, phase margin 70.0 deg; compact model 29.02 kHz, 70.5 deg
+TI (5.0, 0.008, 1e-05, 5): crossover 19.67 kHz, phase margin 78.6 deg; compact model 19.77 kHz, 79.0 deg
+TI (5.0, 0.008, 0.00047, 5): crossover 1.51 kHz, phase margin 74.5 deg; compact model 1.52 kHz, 74.7 deg
+TI (5.0, 1.0, 1e-09, 5): crossover 100.92 kHz, phase margin 63.0 deg; compact model 99.90 kHz, 64.8 deg
+TI (5.0, 1.0, 1e-05, 5): crossover 79.87 kHz, phase margin 65.9 deg; compact model 79.42 kHz, 67.2 deg
+TI (5.0, 1.0, 0.00047, 5): crossover 40.19 kHz, phase margin 118.6 deg; compact model 40.07 kHz, 119.3 deg
+PASS  TI amplifier models, 45 cases (0.8-5 V, 1 uA-1 A, 1 nF-470 uF): lowest phase margin: 47.56 deg  (limit >= 30 deg)
+PASS     largest difference to the compact models: 1.833 deg  (limit <= 10 deg)
+PASS     cases without a result: 0   (limit <= 0 )
+method (0.8, 1e-06, 1e-05, 1): tones 85.81 deg, AC run 86.22 deg
+method (0.8, 0.06, 0.00047, 4): tones 99.24 deg, AC run 99.41 deg
+method (0.8, 1.0, 1e-09, 5): tones 69.39 deg, AC run 69.36 deg
+method (3.3, 0.005, 0.00047, 3): tones 80.24 deg, AC run 80.34 deg
+method (3.3, 1.0, 1e-05, 5): tones 67.46 deg, AC run 67.42 deg
+method (5.0, 0.06, 0.00047, 4): tones 89.47 deg, AC run 89.55 deg
+method (5.0, 1.0, 0.00047, 5): tones 119.28 deg, AC run 119.28 deg
+PASS  Method check: injected tones against the AC run, compact models: 0.4189 deg  (limit <= 1 deg)
+PASS  TI amplifier models, 5.0 V, 1 A, 0.001 uF: gain margin (compact model gives 18.3 dB): 15.08 dB  (limit >= 6 dB)
+PASS  TI amplifier models, 3.3 V, 1 A, 0.001 uF: gain margin (compact model gives 18.3 dB): 15.13 dB  (limit >= 6 dB)
+PASS  TI amplifier models, 0.8 V, 1 A, 0.001 uF: gain margin (compact model gives 18.4 dB): 15.45 dB  (limit >= 6 dB)
+locked: lowest phase margin at (0.8, 1e-06, 0.00047, (5, 0.0045, 1)) (np.float64(512.3284076179864), np.float64(32.52166186132712), np.float64(53.86814425697242))
+PASS  Range 5 locked, 342 cases with the bank in circuit (0.8-5 V, 1 uA-8 mA, 55 mohm-220 ohm, 10-470 uF): lowest phase margin: 36.67 deg  (limit >= 30 deg)
+PASS     the same with the bank bypassed: 32.52 deg  (limit >= 30 deg)
+PASS     from 1.8 V up, bank in circuit: 52.55 deg  (limit >= 45 deg)
+PASS     lowest gain margin: 32.11 dB  (limit >= 6 dB)
+TI locked (0.8, 1e-06, 0.00047, (5, 0.055, 1)): phase margin 35.9 deg; compact model 36.7 deg
+TI locked (0.8, 1e-06, 0.00047, (5, 0.055, 0)): phase margin 37.0 deg; compact model 37.8 deg
+TI locked (0.8, 0.001, 0.00047, (5, 0.055, 1)): phase margin 39.0 deg; compact model 39.7 deg
+TI locked (0.8, 0.001, 0.00047, (5, 0.055, 0)): phase margin 40.1 deg; compact model 40.8 deg
+TI locked (1.8, 1e-06, 0.00047, (5, 0.055, 1)): phase margin 52.1 deg; compact model 52.6 deg
+TI locked (3.3, 1e-06, 0.00047, (5, 0.055, 1)): phase margin 67.6 deg; compact model 67.9 deg
+TI locked (5.0, 0.008, 0.00047, (5, 220, 1)): phase margin 70.0 deg; compact model 70.5 deg
+PASS     TI amplifier models, the 7 worst of these cases: lowest phase margin: 35.88 deg  (limit >= 30 deg)

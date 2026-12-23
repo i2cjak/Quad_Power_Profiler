@@ -1,0 +1,14 @@
+testbench,check,result,limit,verdict
+sch_tb25_vin_ripple,"VIN moves by 0.15 V peak to peak at the socket, square, 130 Hz to 90 kHz, C247 20 % larger: highest current in C247 as a share of its rating, harmonic by harmonic",77.16 %,<= 100 %,PASS
+sch_tb25_vin_ripple,   highest power in R284 (2 W),0.0437 W,<= 1 W,PASS
+sch_tb25_vin_ripple,"   0.8 V at 10 Hz, with the factor for 120 Hz, the lowest that the maker gives: share of the rating",30.1 %,<= 100 %,PASS
+sch_tb25_vin_ripple,"Load pulses of 0 and 1.2 A, 130 to 990 Hz, supply and lead of 0.1 ohm, once with 30 mV of ripple in step: VIN moves by",0.15 V,<= 0.16 V,PASS
+sch_tb25_vin_ripple,   highest current in C247 as a share of its rating,74.47 %,<= 100 %,PASS
+sch_tb25_vin_ripple,"Load pulses of 0 and 1.2 A, 1 to 90 kHz, supply of 0.1 and 1 ohm, 1 and 10 uF at the load: highest current in C247 as a share of its rating",55.2 %,<= 100 %,PASS
+sch_tb25_vin_ripple,   highest RMS current in C247,0.4976 A,<= 0.87 A,PASS
+sch_tb25_vin_ripple,   highest power in R284 (2 W),0.02972 W,<= 1 W,PASS
+sch_tb25_vin_ripple,Not allowed: load pulses of 1.2 A at 990 Hz from a supply of 0.5 ohm: current in C247 as a share of its rating,209.9 %,<= 400 %,PASS
+sch_tb25_vin_ripple,   VIN moves by,0.5497 V,>= 0.3 V,PASS
+sch_tb25_vin_ripple,"   heat in C247, estimated with its loss factor, as a share of what the rated ripple current makes",3.286 %,<= 20 %,PASS
+sch_tb25_vin_ripple,Not allowed: a supply that switches between 1 and 4.8 V at 2 kHz: power in R284 (2 W),3.847 W,<= 6 W,PASS
+sch_tb25_vin_ripple,   RMS current in C247 (0.87 A allowed),5.662 A,<= 10 A,PASS

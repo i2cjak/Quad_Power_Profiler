@@ -1,0 +1,170 @@
+PASS  Off, 5.0 V applied: steady current past the output switch: 0.779 nA  (limit <= 100 nA)
+PASS     current into the terminal: 0.0002195 uA  (limit <= 10 uA)
+PASS     internal nodes behind the switch: kick from the applied edge through the capacitance of the switch: 182.8 mV  (limit <= 300 mV)
+PASS     internal nodes behind the switch 10 ms later: 54.66 mV  (limit <= 300 mV)
+PASS  Off, 4.2 V applied: steady current past the output switch: 1.504 nA  (limit <= 100 nA)
+PASS     current into the terminal: 0.0003998 uA  (limit <= 10 uA)
+PASS     internal nodes behind the switch: kick from the applied edge through the capacitance of the switch: 163.5 mV  (limit <= 300 mV)
+PASS     internal nodes behind the switch 10 ms later: 54.66 mV  (limit <= 300 mV)
+PASS  Unpowered, 5.0 V on one output: steady current past the output switch: 5.085 nA  (limit <= 100 nA)
+PASS     current into the terminal: 4.407 uA  (limit <= 10 uA)
+PASS     unpowered rail +12VA lifted to: 19.89 mV  (limit <= 300 mV)
+PASS     unpowered rail +5VA lifted to: 0.1665 mV  (limit <= 300 mV)
+PASS  Unpowered, 5.0 V on all four outputs: steady current past the output switch: 5.083 nA  (limit <= 100 nA)
+PASS     current into the terminal: 4.396 uA  (limit <= 10 uA)
+PASS     unpowered rail +12VA lifted to: 30.05 mV  (limit <= 300 mV)
+PASS     unpowered rail +5VA lifted to: 0.2504 mV  (limit <= 300 mV)
+PASS  Unpowered, 5.0 V on all four outputs, 0.5 kohm more on every rail: steady current past the output switch: 5.089 nA  (limit <= 100 nA)
+PASS     current into the terminal: 4.42 uA  (limit <= 10 uA)
+PASS     unpowered rail +12VA lifted to: 15.02 mV  (limit <= 300 mV)
+PASS     unpowered rail +5VA lifted to: 0.2133 mV  (limit <= 300 mV)
+PASS  Sourcing 3.3 V, 4.2 V applied: steady reverse current: 0.9828 mA  (limit <= 5 mA)
+PASS     peak: 0.01287 A  (limit <= 25 A)
+PASS     time above 0.1 A: 0 us  (limit <= 5 us)
+PASS     charge that flowed back: 5.598 uC  (limit <= 60 uC)
+PASS     buck rail stays below: 5.049 V  (limit <= 6.3 V)
+PASS  Sourcing 3.3 V at 1 A, 5.0 V applied: steady reverse current: 1.784 mA  (limit <= 5 mA)
+PASS     peak: 1.942 A  (limit <= 25 A)
+PASS     time above 0.1 A: 0.2972 us  (limit <= 5 us)
+PASS     charge that flowed back: 9.032 uC  (limit <= 60 uC)
+PASS     buck rail stays below: 6.086 V  (limit <= 6.3 V)
+PASS  Sourcing 3.3 V at 1 A, 5.0 V applied, range clock stopped: steady reverse current: 1.784 mA  (limit <= 5 mA)
+PASS     peak: 1.942 A  (limit <= 25 A)
+PASS     time above 0.1 A: 0.2991 us  (limit <= 5 us)
+PASS     charge that flowed back: 9.032 uC  (limit <= 60 uC)
+PASS     buck rail stays below: 6.086 V  (limit <= 6.3 V)
+PASS  Sourcing 0.8 V at 1 A, 5.0 V applied: steady reverse current: 4.291 mA  (limit <= 5 mA)
+PASS     peak: 2.983 A  (limit <= 25 A)
+PASS     time above 0.1 A: 0.227 us  (limit <= 5 us)
+PASS     charge that flowed back: 17.41 uC  (limit <= 60 uC)
+PASS     buck rail stays below: 6.221 V  (limit <= 6.3 V)
+PASS  Sourcing 0.8 V at 1 A with the range locked, 5.0 V applied: steady reverse current: 4.291 mA  (limit <= 5 mA)
+PASS     peak: 2.984 A  (limit <= 25 A)
+PASS     time above 0.1 A: 0.2269 us  (limit <= 5 us)
+PASS     charge that flowed back: 17.41 uC  (limit <= 60 uC)
+PASS     buck rail stays below: 6.221 V  (limit <= 6.3 V)
+PASS  Sourcing 0.8 V, 5.0 V applied: steady reverse current: 4.242 mA  (limit <= 5 mA)
+PASS     peak: 0.05863 A  (limit <= 25 A)
+PASS     time above 0.1 A: 0 us  (limit <= 5 us)
+PASS     charge that flowed back: 17.18 uC  (limit <= 60 uC)
+PASS     buck rail stays below: 6.096 V  (limit <= 6.3 V)
+PASS  Ammeter, 3.3 V supply, 5.0 V applied: steady reverse current: 1.4 mA  (limit <= 5 mA)
+PASS     peak: 0.02388 A  (limit <= 25 A)
+PASS     time above 0.1 A: 0 us  (limit <= 5 us)
+PASS     charge that flowed back: 6.184 uC  (limit <= 60 uC)
+PASS  Ammeter, 3.3 V supply at 1 A, 5.0 V applied: steady reverse current: 1.421 mA  (limit <= 5 mA)
+PASS     peak: 1.981 A  (limit <= 25 A)
+PASS     time above 0.1 A: 0.2831 us  (limit <= 5 us)
+PASS     charge that flowed back: 6.566 uC  (limit <= 60 uC)
+PASS  Ammeter, 3.3 V supply at 1 A, 5.0 V applied, range clock stopped: steady reverse current: 1.421 mA  (limit <= 5 mA)
+PASS     peak: 1.983 A  (limit <= 25 A)
+PASS     time above 0.1 A: 0.2896 us  (limit <= 5 us)
+PASS     charge that flowed back: 6.566 uC  (limit <= 60 uC)
+PASS  Ammeter, 0.8 V supply at 1 A, 5.0 V applied: steady reverse current: 3.355 mA  (limit <= 5 mA)
+PASS     peak: 3.031 A  (limit <= 25 A)
+PASS     time above 0.1 A: 0.2495 us  (limit <= 5 us)
+PASS     charge that flowed back: 15.45 uC  (limit <= 60 uC)
+PASS  Ammeter at 1 A from a 3.3 V supply that cannot sink, 1 uF, 5.0 V applied: steady reverse current: 1.387 mA  (limit <= 5 mA)
+PASS     peak: 1.971 A  (limit <= 25 A)
+PASS     time above 0.1 A: 0.283 us  (limit <= 5 us)
+PASS     charge that flowed back: 6.405 uC  (limit <= 60 uC)
+PASS     charge that went through the ammeter pair into VIN in the first 20 us: 0.001383 uC  (limit <= 20 uC)
+PASS     more of it from then to the end: 4.285e-05 uC  (limit <= 1 uC)
+PASS     the capacitor of that supply charges from its working voltage to: 3.32 V  (limit <= 5.2 V)
+    Ammeter at 1 A from a 3.3 V supply that cannot sink, 1 uF, 5.0 V applied: capacitor from 3.300 to 3.320 V, terminal up to 3.320 V
+PASS  Ammeter at 1 A from a 3.3 V supply that cannot sink, 10 uF, 5.0 V applied: steady reverse current: 1.388 mA  (limit <= 5 mA)
+PASS     peak: 1.975 A  (limit <= 25 A)
+PASS     time above 0.1 A: 0.2808 us  (limit <= 5 us)
+PASS     charge that flowed back: 6.412 uC  (limit <= 60 uC)
+PASS     charge that went through the ammeter pair into VIN in the first 20 us: 0.009344 uC  (limit <= 20 uC)
+PASS     more of it from then to the end: 4.292e-05 uC  (limit <= 1 uC)
+PASS     the capacitor of that supply charges from its working voltage to: 3.32 V  (limit <= 5.2 V)
+    Ammeter at 1 A from a 3.3 V supply that cannot sink, 10 uF, 5.0 V applied: capacitor from 3.300 to 3.320 V, terminal up to 3.320 V
+PASS  Ammeter at 1 A from a 3.3 V supply that cannot sink, 100 uF, 5.0 V applied: steady reverse current: 1.389 mA  (limit <= 5 mA)
+PASS     peak: 1.98 A  (limit <= 25 A)
+PASS     time above 0.1 A: 0.2798 us  (limit <= 5 us)
+PASS     charge that flowed back: 6.416 uC  (limit <= 60 uC)
+PASS     charge that went through the ammeter pair into VIN in the first 20 us: 0.0195 uC  (limit <= 20 uC)
+PASS     more of it from then to the end: 4.292e-05 uC  (limit <= 1 uC)
+PASS     the capacitor of that supply charges from its working voltage to: 3.32 V  (limit <= 5.2 V)
+    Ammeter at 1 A from a 3.3 V supply that cannot sink, 100 uF, 5.0 V applied: capacitor from 3.300 to 3.320 V, terminal up to 3.320 V
+PASS  Ammeter at 1 A from a 0.8 V supply that cannot sink, 1 uF, 5.0 V applied: steady reverse current: 3.32 mA  (limit <= 5 mA)
+PASS     peak: 3.012 A  (limit <= 25 A)
+PASS     time above 0.1 A: 0.2471 us  (limit <= 5 us)
+PASS     charge that flowed back: 15.28 uC  (limit <= 60 uC)
+PASS     charge that went through the ammeter pair into VIN in the first 20 us: 0.001824 uC  (limit <= 20 uC)
+PASS     more of it from then to the end: 0.0001841 uC  (limit <= 1 uC)
+PASS     the capacitor of that supply charges from its working voltage to: 0.82 V  (limit <= 5.2 V)
+    Ammeter at 1 A from a 0.8 V supply that cannot sink, 1 uF, 5.0 V applied: capacitor from 0.800 to 0.820 V, terminal up to 0.820 V
+PASS  Ammeter at 1 A from a 0.8 V supply that cannot sink, 10 uF, 5.0 V applied: steady reverse current: 3.322 mA  (limit <= 5 mA)
+PASS     peak: 3.031 A  (limit <= 25 A)
+PASS     time above 0.1 A: 0.2458 us  (limit <= 5 us)
+PASS     charge that flowed back: 15.29 uC  (limit <= 60 uC)
+PASS     charge that went through the ammeter pair into VIN in the first 20 us: 0.01917 uC  (limit <= 20 uC)
+PASS     more of it from then to the end: 0.0001842 uC  (limit <= 1 uC)
+PASS     the capacitor of that supply charges from its working voltage to: 0.82 V  (limit <= 5.2 V)
+    Ammeter at 1 A from a 0.8 V supply that cannot sink, 10 uF, 5.0 V applied: capacitor from 0.800 to 0.820 V, terminal up to 0.820 V
+PASS  Ammeter at 1 A from a 0.8 V supply that cannot sink, 100 uF, 5.0 V applied: steady reverse current: 3.323 mA  (limit <= 5 mA)
+PASS     peak: 3.033 A  (limit <= 25 A)
+PASS     time above 0.1 A: 0.2449 us  (limit <= 5 us)
+PASS     charge that flowed back: 15.3 uC  (limit <= 60 uC)
+PASS     charge that went through the ammeter pair into VIN in the first 20 us: 0.03243 uC  (limit <= 20 uC)
+PASS     more of it from then to the end: 0.0001841 uC  (limit <= 1 uC)
+PASS     the capacitor of that supply charges from its working voltage to: 0.82 V  (limit <= 5.2 V)
+    Ammeter at 1 A from a 0.8 V supply that cannot sink, 100 uF, 5.0 V applied: capacitor from 0.800 to 0.820 V, terminal up to 0.820 V
+PASS  Ammeter at 1 A from a 0.8 V supply that cannot sink, 100 uF, 5.0 V applied for 60 ms: steady reverse current: 2.982 mA  (limit <= 5 mA)
+PASS     peak: 3.028 A  (limit <= 25 A)
+PASS     time above 0.1 A: 0.2354 us  (limit <= 5 us)
+PASS     charge that flowed back: 159.4 uC  (limit <= 250 uC)
+PASS     charge that went through the ammeter pair into VIN in the first 20 us: 0.03215 uC  (limit <= 20 uC)
+PASS     more of it from then to the end: 0.001918 uC  (limit <= 1 uC)
+PASS     the capacitor of that supply charges from its working voltage to: 0.82 V  (limit <= 5.2 V)
+    Ammeter at 1 A from a 0.8 V supply that cannot sink, 100 uF, 5.0 V applied for 60 ms: capacitor from 0.800 to 0.820 V, terminal up to 0.820 V
+PASS  Ammeter at 1 A, 0.8 V supply, 5.0 V applied, 10 mohm on both sides: steady reverse current: 3.329 mA  (limit <= 5 mA)
+PASS     peak: 7.647 A  (limit <= 60 A)
+PASS     time above 0.1 A: 0.5172 us  (limit <= 5 us)
+PASS     charge that flowed back: 15.43 uC  (limit <= 60 uC)
+PASS  Ammeter at 1 A, 3.3 V supply, 5.0 V applied for 3 ms, load returns: lowest output: 3.183 V  (limit >= 3 V)
+PASS     output within 2 % of its earlier value after: 21.84 us  (limit <= 300 us)
+PASS     ammeter path on again: gate at the end: 11.84 V  (limit >= 10 V)
+PASS     reading at the end over the true current: 102 %  (limit 95 .. 105 %)
+PASS  Ammeter, VIN open, 5.0 V applied: steady reverse current: 3.944 mA  (limit <= 5 mA)
+PASS     peak: 0.06963 A  (limit <= 25 A)
+PASS     time above 0.1 A: 0 us  (limit <= 5 us)
+PASS     charge that flowed back: 17.78 uC  (limit <= 60 uC)
+PASS     VIN terminal rises to: 3.143e-06 V  (limit <= 5.1 V)
+PASS  Ammeter, VIN open, channel then switched off: steady reverse current: 1.946e-05 mA  (limit <= 5 mA)
+PASS     current past the output switch at the end: 0.01946 uA  (limit <= 0.1 uA)
+PASS  Sourcing 3.3 V, 3.35 V applied (no chatter): switching of the reverse trip after the first 50 us: 0 edges  (limit 0 .. 1 edges)
+PASS     steady reverse current: 0.05001 mA  (limit <= 0.6 mA)
+PASS  Ammeter, 3.3 V supply, 3.35 V applied (no chatter): switching of the reverse trip after the first 50 us: 0 edges  (limit 0 .. 1 edges)
+PASS     steady reverse current: 0.09561 mA  (limit <= 0.6 mA)
+    Off, 5.0 V applied ['7.79e-07', '0.003237', '0', '0.004208', '0.05466', '0.001568', '1.254e-09', '0.2001']
+    Off, 4.2 V applied ['1.504e-06', '0.00277', '0', '0.003682', '0.05466', '0.001568', '1.254e-09', '0.2001']
+    Unpowered, 5.0 V on one output ['5.085e-06', '0.003153', '0', '0.003723', '0.0002125', '8.553e-09', '1.877e-14', '6.54e-08']
+    Unpowered, 5.0 V on all four outputs ['5.083e-06', '0.003153', '0', '0.003723', '0.0002181', '8.556e-09', '3.096e-14', '2.178e-07']
+    Unpowered, 5.0 V on all four outputs, 0.5 kohm more on every rail ['5.089e-06', '0.003153', '0', '0.003723', '0.0002053', '8.548e-09', '3.48e-15', '9.112e-08']
+    Sourcing 3.3 V, 4.2 V applied ['0.9828', '0.01287', '0', '5.598', '3.301', '5.049', '2.931e-09', '0.01374']
+    Sourcing 3.3 V at 1 A, 5.0 V applied ['1.784', '1.942', '0.2972', '9.032', '3.377', '6.086', '2.94e-09', '0.01693']
+    Sourcing 3.3 V at 1 A, 5.0 V applied, range clock stopped ['1.784', '1.942', '0.2991', '9.032', '3.377', '6.086', '2.94e-09', '0.01693']
+    Sourcing 0.8 V at 1 A, 5.0 V applied ['4.291', '2.983', '0.227', '17.41', '0.8809', '6.221', '5.858e-09', '0.01693']
+    Sourcing 0.8 V at 1 A with the range locked, 5.0 V applied ['4.291', '2.984', '0.2269', '17.41', '0.8809', '6.221', '5.858e-09', '0.01693']
+    Sourcing 0.8 V, 5.0 V applied ['4.242', '0.05863', '0', '17.18', '0.8025', '6.096', '2.688e-09', '0.01693']
+    Ammeter, 3.3 V supply, 5.0 V applied ['1.4', '0.02388', '0', '6.184', '3.614', '0.0009507', '3.3', '0.01693']
+    Ammeter, 3.3 V supply at 1 A, 5.0 V applied ['1.421', '1.981', '0.2831', '6.566', '3.593', '0.000955', '3.3', '0.01693']
+    Ammeter, 3.3 V supply at 1 A, 5.0 V applied, range clock stopped ['1.421', '1.983', '0.2896', '6.566', '3.593', '0.000955', '3.3', '0.01693']
+    Ammeter, 0.8 V supply at 1 A, 5.0 V applied ['3.355', '3.031', '0.2495', '15.45', '1.685', '0.001415', '0.8', '0.01693']
+    Ammeter at 1 A from a 3.3 V supply that cannot sink, 1 uF, 5.0 V applied ['1.387', '1.971', '0.283', '6.405', '3.627', '0.0009534', '3.32', '0.01693']
+    Ammeter at 1 A from a 3.3 V supply that cannot sink, 10 uF, 5.0 V applied ['1.388', '1.975', '0.2808', '6.412', '3.625', '0.0009534', '3.32', '0.01693']
+    Ammeter at 1 A from a 3.3 V supply that cannot sink, 100 uF, 5.0 V applied ['1.389', '1.98', '0.2798', '6.416', '3.624', '0.0009533', '3.32', '0.01693']
+    Ammeter at 1 A from a 0.8 V supply that cannot sink, 1 uF, 5.0 V applied ['3.32', '3.012', '0.2471', '15.28', '1.719', '0.001414', '0.82', '0.01693']
+    Ammeter at 1 A from a 0.8 V supply that cannot sink, 10 uF, 5.0 V applied ['3.322', '3.031', '0.2458', '15.29', '1.717', '0.001414', '0.82', '0.01693']
+    Ammeter at 1 A from a 0.8 V supply that cannot sink, 100 uF, 5.0 V applied ['3.323', '3.033', '0.2449', '15.3', '1.716', '0.001414', '0.82', '0.01693']
+    Ammeter at 1 A from a 0.8 V supply that cannot sink, 100 uF, 5.0 V applied for 60 ms ['2.982', '3.028', '0.2354', '159.4', '2.22', '0.003607', '0.82', '0.01693']
+    Ammeter at 1 A, 0.8 V supply, 5.0 V applied, 10 mohm on both sides ['3.329', '7.647', '0.5172', '15.43', '1.71', '0.001414', '0.8', '0.01693']
+    Ammeter at 1 A, 3.3 V supply, 5.0 V applied for 3 ms ['-1000', '1.981', '0.2831', '5.123', '3.522', '0.001116', '3.25', '2.693']
+    Ammeter, VIN open, 5.0 V applied ['3.944', '0.06963', '0', '17.78', '1.104', '0.001552', '3.143e-06', '0.01693']
+    Ammeter, VIN open, channel then switched off ['1.946e-05', '0.06963', '0', '9.565', '0.5941', '0.00275', '1.717e-06', '0.1949']
+    Sourcing 3.3 V, 3.35 V applied (no chatter) ['0.05001', '0.0008619', '0', '0.2015', '3.3', '4.126', '1.808e-09', '0.01036']
+    Ammeter, 3.3 V supply, 3.35 V applied (no chatter) ['0.09561', '0.0007269', '0', '0.303', '3.3', '0.001089', '3.3', '0.01036']
+PASS  Reading while reversed, highest converter code (normal zero is about 3200): 271   (limit <= 1600 )

@@ -1,0 +1,100 @@
+testbench,check,result,limit,verdict
+sch_tb16_protection,Ammeter 5 V into 1.5 ohm: FLT_N low after,0.2499 ms,<= 60 ms,PASS
+sch_tb16_protection,   output latched off after,8.557 ms,0.5 .. 60 ms,PASS
+sch_tb16_protection,   current while limiting,1.336 A,1.1 .. 1.6 A,PASS
+sch_tb16_protection,   fault line afterwards,0.001718 V,<= 0.5 V,PASS
+sch_tb16_protection,   current through the output afterwards,2.265e-07 mA,<= 1 mA,PASS
+sch_tb16_protection,   energy in the pass stage,30.75 mJ,<= 80 mJ,PASS
+sch_tb16_protection,   peak current,3.877 A,<= 45 A,PASS
+sch_tb16_protection,   highest current later than 0.3 ms after the fault,3.877 A,<= 10 A,PASS
+sch_tb16_protection,   energy in the 50 mohm shunt,0.8488 mJ,<= 30 mJ,PASS
+sch_tb16_protection,Ammeter 5 V shorted (50 mohm): FLT_N low after,0.01713 ms,<= 60 ms,PASS
+sch_tb16_protection,   output latched off after,7.955 ms,0.5 .. 60 ms,PASS
+sch_tb16_protection,   current while limiting,0.8428 A,<= 1.6 A,PASS
+sch_tb16_protection,   fault line afterwards,0.001718 V,<= 0.5 V,PASS
+sch_tb16_protection,   current through the output afterwards,5.833e-07 mA,<= 1 mA,PASS
+sch_tb16_protection,   energy in the pass stage,28.7 mJ,<= 80 mJ,PASS
+sch_tb16_protection,   peak current,32.75 A,<= 45 A,PASS
+sch_tb16_protection,   highest current later than 0.3 ms after the fault,5.8 A,<= 10 A,PASS
+sch_tb16_protection,   energy in the 50 mohm shunt,3.044 mJ,<= 30 mJ,PASS
+sch_tb16_protection,Ammeter 0.8 V into 0.3 ohm: FLT_N low after,0.3286 ms,<= 60 ms,PASS
+sch_tb16_protection,   output latched off after,37.41 ms,0.5 .. 60 ms,PASS
+sch_tb16_protection,   current while limiting,1.34 A,1.1 .. 1.6 A,PASS
+sch_tb16_protection,   fault line afterwards,0.001718 V,<= 0.5 V,PASS
+sch_tb16_protection,   current through the output afterwards,1.424e-08 mA,<= 1 mA,PASS
+sch_tb16_protection,   energy in the pass stage,12.66 mJ,<= 80 mJ,PASS
+sch_tb16_protection,   peak current,3.649 A,<= 45 A,PASS
+sch_tb16_protection,   highest current later than 0.3 ms after the fault,3.649 A,<= 10 A,PASS
+sch_tb16_protection,   energy in the 50 mohm shunt,3.253 mJ,<= 30 mJ,PASS
+sch_tb16_protection,Source 3.3 V into 1.5 ohm: FLT_N low after,0.2843 ms,<= 60 ms,PASS
+sch_tb16_protection,   output latched off after,13.71 ms,0.5 .. 60 ms,PASS
+sch_tb16_protection,   current while limiting,1.336 A,1.1 .. 1.6 A,PASS
+sch_tb16_protection,   fault line afterwards,0.001718 V,<= 0.5 V,PASS
+sch_tb16_protection,   current through the output afterwards,1.801e-08 mA,<= 1 mA,PASS
+sch_tb16_protection,   energy in the pass stage,13 mJ,<= 80 mJ,PASS
+sch_tb16_protection,   peak current,3.381 A,<= 45 A,PASS
+sch_tb16_protection,   highest current later than 0.3 ms after the fault,3.033 A,<= 10 A,PASS
+sch_tb16_protection,   energy in the 50 mohm shunt,1.211 mJ,<= 30 mJ,PASS
+sch_tb16_protection,"Source 5 V shorted (50 mohm), the channel retries: average current",285.2 mA,<= 1000 mA,PASS
+sch_tb16_protection,   average power in the pass stage,0.08838 W,<= 0.5 W,PASS
+sch_tb16_protection,   peak current,37.88 A,<= 45 A,PASS
+sch_tb16_protection,   average power in the 50 mohm shunt,26.26 mW,<= 100 mW,PASS
+sch_tb16_protection,   first event flag after,0.1476 us,<= 5 us,PASS
+sch_tb16_protection,   highest output from then on (firmware switches off when VMON stays below 75 % of the setpoint),2.461 % of setpoint,<= 25 % of setpoint,PASS
+sch_tb16_protection,"Source 3.3 V shorted (50 mohm), the channel retries: average current",582 mA,<= 1000 mA,PASS
+sch_tb16_protection,   average power in the pass stage,0.1216 W,<= 0.5 W,PASS
+sch_tb16_protection,   peak current,25.39 A,<= 45 A,PASS
+sch_tb16_protection,   average power in the 50 mohm shunt,70.64 mW,<= 100 mW,PASS
+sch_tb16_protection,   first event flag after,0.1623 us,<= 5 us,PASS
+sch_tb16_protection,   highest output from then on (firmware switches off when VMON stays below 75 % of the setpoint),4.851 % of setpoint,<= 25 % of setpoint,PASS
+sch_tb16_protection,Source 0.8 V into 0.35 ohm: FLT_N low after,0.338 ms,<= 60 ms,PASS
+sch_tb16_protection,   output latched off after,44.9 ms,0.5 .. 60 ms,PASS
+sch_tb16_protection,   current while limiting,1.34 A,1.1 .. 1.6 A,PASS
+sch_tb16_protection,   fault line afterwards,0.001718 V,<= 0.5 V,PASS
+sch_tb16_protection,   current through the output afterwards,1.402e-08 mA,<= 1 mA,PASS
+sch_tb16_protection,   energy in the pass stage,42.44 mJ,<= 80 mJ,PASS
+sch_tb16_protection,   peak current,3.408 A,<= 45 A,PASS
+sch_tb16_protection,   highest current later than 0.3 ms after the fault,1.939 A,<= 10 A,PASS
+sch_tb16_protection,   energy in the 50 mohm shunt,3.896 mJ,<= 30 mJ,PASS
+sch_tb16_protection,Source 0.8 V shorted (50 mohm): FLT_N low after,1.922 ms,<= 60 ms,PASS
+sch_tb16_protection,   output latched off after,41.84 ms,0.5 .. 60 ms,PASS
+sch_tb16_protection,   current while limiting,1.341 A,<= 1.6 A,PASS
+sch_tb16_protection,   fault line afterwards,0.001718 V,<= 0.5 V,PASS
+sch_tb16_protection,   current through the output afterwards,1.392e-08 mA,<= 1 mA,PASS
+sch_tb16_protection,   energy in the pass stage,39.03 mJ,<= 80 mJ,PASS
+sch_tb16_protection,   peak current,6.268 A,<= 45 A,PASS
+sch_tb16_protection,   highest current later than 0.3 ms after the fault,3.367 A,<= 10 A,PASS
+sch_tb16_protection,   energy in the 50 mohm shunt,3.657 mJ,<= 30 mJ,PASS
+sch_tb16_protection,5 V shorted behind the 6.2 ohm ESR branch alone: current (below the current limit),0.7906 A,<= 1.2 A,PASS
+sch_tb16_protection,   power in the branch until firmware switches the output off,3.896 W,<= 4.2 W,PASS
+sch_tb16_protection,   energy in the 1 W 2512 resistor in 0.5 s (five times its rating for 1 s: 5 J),1.948 J,<= 2.5 J,PASS
+sch_tb16_protection,   current after that,2.09e-08 mA,<= 1 mA,PASS
+sch_tb16_protection,5 V through the 220 ohm branch into 470 uF from 0 V: trip line stays low,0.001368 V,<= 1 V,PASS
+sch_tb16_protection,   charged to the end value,98.61 %,>= 97 %,PASS
+sch_tb16_protection,ESR gate lines: highest current a register output can carry (12.36 V over 2.7 kohm - 5 %),4.819 mA,<= 10 mA,PASS
+sch_tb16_protection,"Ammeter 5 V, 470 uF hot-plugged: latch stays quiet, highest timer voltage (trips at 0.35 V)",0.06626 V,<= 0.33 V,PASS
+sch_tb16_protection,   charged to the end value,99.42 %,>= 97 %,PASS
+sch_tb16_protection,"Source 5 V, 470 uF hot-plugged: latch stays quiet, highest timer voltage (trips at 0.35 V)",0.007705 V,<= 0.33 V,PASS
+sch_tb16_protection,   charged to the end value,99.94 %,>= 97 %,PASS
+sch_tb16_protection,"Ammeter 5 V, 1000 uF hot-plugged: latch stays quiet, highest timer voltage (trips at 0.35 V)",0.1764 V,<= 0.33 V,PASS
+sch_tb16_protection,   charged to the end value,99.6 %,>= 97 %,PASS
+sch_tb16_protection,"Ammeter 5 V, 2200 uF hot-plugged: the latch trips (documented limit)",1 ,>= 1 ,PASS
+sch_tb16_protection,"Ammeter on and off, 5 V: peak current in the switch pins of U211, averaged over 20 ns",3.394 mA,<= 10 mA,PASS
+sch_tb16_protection,   peak output current of the control register,4.968 mA,<= 10 mA,PASS
+sch_tb16_protection,   peak current in Q216 and Q217 (rated 220 mA),7.202 mA,<= 200 mA,PASS
+sch_tb16_protection,"Source on and off, 5 V: peak current in the switch pins of U211, averaged over 20 ns",0.004659 mA,<= 10 mA,PASS
+sch_tb16_protection,   peak output current of the control register,3.973 mA,<= 10 mA,PASS
+sch_tb16_protection,   peak current in Q216 and Q217 (rated 220 mA),0.6525 mA,<= 200 mA,PASS
+sch_tb16_protection,"Ammeter off while running, 5 V: peak current in the switch pins of U211, averaged over 20 ns",3.389 mA,<= 10 mA,PASS
+sch_tb16_protection,   peak output current of the control register,2.123 mA,<= 10 mA,PASS
+sch_tb16_protection,   peak current in Q216 and Q217 (rated 220 mA),13.19 mA,<= 200 mA,PASS
+sch_tb16_protection,"Source off while running, 5 V: peak current in the switch pins of U211, averaged over 20 ns",0.008192 mA,<= 10 mA,PASS
+sch_tb16_protection,   peak output current of the control register,3.65 mA,<= 10 mA,PASS
+sch_tb16_protection,   peak current in Q216 and Q217 (rated 220 mA),1.097 mA,<= 200 mA,PASS
+sch_tb16_protection,"Source to ammeter in one step, 5 V: peak current in the switch pins of U211, averaged over 20 ns",8.225 mA,<= 10 mA,PASS
+sch_tb16_protection,   peak output current of the control register,3.649 mA,<= 10 mA,PASS
+sch_tb16_protection,   peak current in Q216 and Q217 (rated 220 mA),23.51 mA,<= 200 mA,PASS
+sch_tb16_protection,Latch stays set until OUT_EN goes low,9.061 V,>= 9 V,PASS
+sch_tb16_protection,Latch cleared by holding OUT_EN low for 0.5 s: trip line afterwards,0.00133 V,<= 0.5 V,PASS
+sch_tb16_protection,   timer when OUT_EN returns (trips at 0.35 V),0.06155 V,<= 0.25 V,PASS
+sch_tb16_protection,   fault line released,3.299 V,>= 3 V,PASS

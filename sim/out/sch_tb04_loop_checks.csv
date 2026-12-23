@@ -1,0 +1,16 @@
+testbench,check,result,limit,verdict
+sch_tb04_loop,"Lowest phase margin over 120 cases (0.8-5 V, 1 uA-1 A, 1 nF-470 uF, all ranges)",48.05 deg,>= 30 deg,PASS
+sch_tb04_loop,   in steady ranges only (range 5 carrying at least 60 mA),60.98 deg,>= 45 deg,PASS
+sch_tb04_loop,Lowest gain margin over the same cases,18.22 dB,>= 6 dB,PASS
+sch_tb04_loop,"TI amplifier models, 45 cases (0.8-5 V, 1 uA-1 A, 1 nF-470 uF): lowest phase margin",47.56 deg,>= 30 deg,PASS
+sch_tb04_loop,   largest difference to the compact models,1.833 deg,<= 10 deg,PASS
+sch_tb04_loop,   cases without a result,0 ,<= 0 ,PASS
+sch_tb04_loop,"Method check: injected tones against the AC run, compact models",0.4189 deg,<= 1 deg,PASS
+sch_tb04_loop,"TI amplifier models, 5.0 V, 1 A, 0.001 uF: gain margin (compact model gives 18.3 dB)",15.08 dB,>= 6 dB,PASS
+sch_tb04_loop,"TI amplifier models, 3.3 V, 1 A, 0.001 uF: gain margin (compact model gives 18.3 dB)",15.13 dB,>= 6 dB,PASS
+sch_tb04_loop,"TI amplifier models, 0.8 V, 1 A, 0.001 uF: gain margin (compact model gives 18.4 dB)",15.45 dB,>= 6 dB,PASS
+sch_tb04_loop,"Range 5 locked, 342 cases with the bank in circuit (0.8-5 V, 1 uA-8 mA, 55 mohm-220 ohm, 10-470 uF): lowest phase margin",36.67 deg,>= 30 deg,PASS
+sch_tb04_loop,   the same with the bank bypassed,32.52 deg,>= 30 deg,PASS
+sch_tb04_loop,"   from 1.8 V up, bank in circuit",52.55 deg,>= 45 deg,PASS
+sch_tb04_loop,   lowest gain margin,32.11 dB,>= 6 dB,PASS
+sch_tb04_loop,"   TI amplifier models, the 7 worst of these cases: lowest phase margin",35.88 deg,>= 30 deg,PASS

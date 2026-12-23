@@ -1,0 +1,5 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "QPP") (type "KiCad") (uri "${KIPRJMOD}/QPP.kicad_sym") (options "") (descr "Quad Power Profiler project symbols"))
+	(lib (name "QPX") (type "KiCad") (uri "${KIPRJMOD}/QPX.kicad_sym") (options "") (descr "Project symbols with pin types corrected for this design"))
+)

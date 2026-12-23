@@ -1,0 +1,151 @@
+PASS  Setting grid of rule 11 at the terminal, 27 units, setpoints 0.8 to 5 V, 0.12 to 1 ohm: largest gap to the wanted value: 2 %  (limit <= 2.01 %)
+PASS     settings that need burden compensation or are refused: 0   (limit <= 0 )
+PASS  Setting grid of rule 11 at the terminal, 27 units, setpoints 0.8 to 5 V, 1 to 10 ohm: largest gap to the wanted value: 3.309 %  (limit <= 3.4 %)
+PASS     settings that need burden compensation or are refused: 0   (limit <= 0 )
+PASS  Setting grid of rule 11 at the terminal, 27 units, setpoints 0.8 to 5 V, 10 to 50 ohm: largest gap to the wanted value: 9.642 %  (limit <= 9.7 %)
+PASS     settings that need burden compensation or are refused: 0   (limit <= 0 )
+PASS  Setting grid of rule 11 at the terminal, 27 units, setpoints 0.8 to 5 V, 50 to 220 ohm: largest gap to the wanted value: 37.48 %  (limit <= 38 %)
+PASS     settings that need burden compensation or are refused: 0   (limit <= 0 )
+PASS     0.075 to 0.119 ohm, with compensation where the unit needs it, setpoints up to 4.2 V: largest gap: 2 %  (limit <= 2.01 %)
+PASS     settings that are refused: 0   (limit <= 0 )
+PASS  Real units, 304 with resistors within their tolerance and switches of 12 to 25 mohm, 0.13 to 1 ohm: largest step from a wanted value to the next setting (the rule itself accepts 2 %): 1.695 %  (limit <= 2 %)
+PASS     1 to 10 ohm: 3.869 %  (limit <= 4 %)
+PASS     10 to 50 ohm: 10.15 %  (limit <= 10.5 %)
+PASS     50 to 220 ohm: 38.29 %  (limit <= 39 %)
+PASS     lowest value that every one of them reaches with compensation: 76.64 mohm  (limit <= 80 mohm)
+PASS     worst wishes where rule 11 does not take the nearest setting: 0   (limit <= 0 )
+    lowest setting of a unit of 50, 56.5 and 65 mohm: without compensation [np.float64(0.105), np.float64(0.112), np.float64(0.12)] with it, up to 4.2 V [np.float64(0.066), np.float64(0.066), np.float64(0.073)] at 5 V [np.float64(0.079), np.float64(0.07), np.float64(0.073)]
+    calibration at the terminal: path 58.08 mohm, with compensation 11.21 mohm, branches [1.223000e-01 2.152000e-01 4.138000e-01 7.593000e-01 1.531300e+00
+ 3.293900e+00 6.278200e+00 1.213610e+01 2.377530e+01 4.724100e+01
+ 9.896850e+01 2.221196e+02]
+PASS  Calibration of rule 16, from readings at the terminal alone, on a unit with resistors up to 1 % off and 4 mohm more in three branches: largest error of a branch: 0.5966 %  (limit <= 1.5 %)
+PASS     path of the unit: 58.08 mohm  (limit 50 .. 65 mohm)
+PASS     what compensation leaves of it: 11.21 mohm  (limit 3.5 .. 18.5 mohm)
+    wanted 75 mohm: branches (1, 2, 3, 5, 8, 9, 10, 11, 12), compensation 1, reported 73.50, measured 73.50 mohm at 0.58 A
+    wanted 80 mohm: branches (1, 2, 4, 5, 8, 12), compensation 1, reported 78.41, measured 78.41 mohm at 0.61 A
+    wanted 90 mohm: branches (1, 2, 7, 12), compensation 1, reported 88.21, measured 88.22 mohm at 0.67 A
+    wanted 100 mohm: branches (1, 3, 5, 7, 8, 10, 11), compensation 1, reported 98.02, measured 98.03 mohm at 0.72 A
+    wanted 110 mohm: branches (1, 4, 5, 7, 9, 12), compensation 1, reported 107.80, measured 107.82 mohm at 0.76 A
+    wanted 120 mohm: branches (1, 2, 3, 4, 7, 8), compensation 0, reported 117.61, measured 117.61 mohm at 1 A
+    wanted 130 mohm: branches (1, 2, 4, 7, 8, 9), compensation 0, reported 127.41, measured 127.41 mohm at 1 A
+    wanted 150 mohm: branches (1, 3, 5), compensation 0, reported 147.00, measured 147.00 mohm at 1 A
+    wanted 200 mohm: branches (2, 3, 7, 10, 12), compensation 0, reported 196.05, measured 196.06 mohm at 1 A
+    wanted 300 mohm: branches (3, 4, 6, 7, 9), compensation 0, reported 294.01, measured 294.02 mohm at 1 A
+    wanted 500 mohm: branches (4, 5, 6, 10, 11, 12), compensation 0, reported 491.09, measured 491.11 mohm at 1 A
+    wanted 1000 mohm: branches (5, 6, 8, 9), compensation 0, reported 983.08, measured 983.00 mohm at 1 A
+    wanted 2000 mohm: branches (6, 7, 9, 11, 12), compensation 0, reported 1982.87, measured 1982.56 mohm at 0.75 A
+    wanted 3300 mohm: branches (7, 8, 9, 10, 12), compensation 0, reported 3290.04, measured 3289.73 mohm at 0.455 A
+    wanted 1e+04 mohm: branches (8, 10), compensation 0, reported 9713.67, measured 9713.89 mohm at 0.15 A
+    wanted 3.55e+04 mohm: branches (10, 11), compensation 0, reported 32035.29, measured 32041.55 mohm at 0.0423 A
+    wanted 1e+05 mohm: branches (11,), compensation 0, reported 99026.62, measured 99026.62 mohm at 0.015 A
+    wanted 2.2e+05 mohm: branches (12,), compensation 0, reported 222177.71, measured 222177.71 mohm at 0.00682 A
+PASS     13 settings of rule 11 with that calibration, 0.12 to 220 ohm, without compensation: resistance in the circuit against what the instrument reports: 0.01954 %  (limit <= 1 %)
+PASS     against the wanted value, up to 10 ohm: 2.861 %  (limit <= 4 %)
+PASS     5 settings of rule 11 with that calibration, 0.075 to 0.11 ohm, with compensation: resistance in the circuit against what the instrument reports: 0.01035 %  (limit <= 2 %)
+PASS     against the wanted value, up to 10 ohm: 2.005 %  (limit <= 4 %)
+   wanted 0.06 compensation 0 calculated 0.060948 measured 0.062809 at 1 A
+   wanted 0.12 compensation 0 calculated 0.11874 measured 0.12106 at 1 A
+   wanted 0.15 compensation 0 calculated 0.14813 measured 0.15064 at 1 A
+   wanted 0.3 compensation 0 calculated 0.29514 measured 0.29737 at 1 A
+   wanted 0.5 compensation 0 calculated 0.49191 measured 0.49398 at 1 A
+   wanted 1 compensation 0 calculated 0.98249 measured 0.98426 at 1 A
+   wanted 2 compensation 0 calculated 1.9849 measured 1.9863 at 0.8 A
+   wanted 5 compensation 0 calculated 4.9948 measured 4.9963 at 0.32 A
+   wanted 10 compensation 0 calculated 10.285 measured 10.287 at 0.16 A
+   wanted 30 compensation 0 calculated 28.459 measured 28.461 at 0.0533 A
+   wanted 100 compensation 0 calculated 100.55 measured 100.55 at 0.016 A
+   wanted 220 compensation 0 calculated 226.28 measured 226.28 at 0.00727 A
+   wanted 0.066 compensation 1 calculated 0.065297 measured 0.066594 at 1 A
+   wanted 0.08 compensation 1 calculated 0.078637 measured 0.080051 at 1 A
+   wanted 0.1 compensation 1 calculated 0.098219 measured 0.099767 at 1 A
+   wanted 0.15 compensation 1 calculated 0.14729 measured 0.14871 at 1 A
+   wanted 0.5 compensation 1 calculated 0.4906 measured 0.49173 at 1 A
+   wanted 1 compensation 1 calculated 0.98294 measured 0.98374 at 1 A
+   wanted 10 compensation 1 calculated 10.239 measured 10.24 at 0.16 A
+   wanted 100 compensation 1 calculated 100.05 measured 100.05 at 0.016 A
+PASS  Resistance at the terminal up to 1 ohm, compensation off: largest distance from the calculated value: 2.509 mohm  (limit <= 5 mohm)
+PASS  Resistance at the terminal above 1 ohm, compensation off: largest distance from the calculated value: 0.07156 %  (limit <= 2 %)
+PASS  Resistance at the terminal up to 1 ohm, compensation on: largest distance from the calculated value: 1.547 mohm  (limit <= 5 mohm)
+PASS  Resistance at the terminal above 1 ohm, compensation on: largest distance from the calculated value: 0.005466 %  (limit <= 2 %)
+PASS  Lowest resistance at the terminal, bank bypassed, compensation off: 62.81 mohm  (limit <= 65 mohm)
+    Coin cell, 3.0 V 10 ohm, 15 mA x 3 ms: open circuit 3.0000 V, idle 2.9923 V, end of pulse 2.8484 V, dV from open circuit 151.6 mV, I x R 150.0 mV
+PASS  Coin cell, 3.0 V 10 ohm, 15 mA x 3 ms: terminal voltage against open circuit minus I x R wanted: -1.623 mV  (limit -6 .. 6 mV)
+PASS     terminal voltage at idle against open circuit: -7.646 mV  (limit -65 .. 1 mV)
+    Two alkaline cells, 3.0 V 0.5 ohm, 500 mA x 2 ms: open circuit 3.0000 V, idle 2.9958 V, end of pulse 2.7532 V, dV from open circuit 246.8 mV, I x R 250.0 mV
+PASS  Two alkaline cells, 3.0 V 0.5 ohm, 500 mA x 2 ms: terminal voltage against open circuit minus I x R wanted: 3.248 mV  (limit -10 .. 10 mV)
+PASS     terminal voltage at idle against open circuit: -4.16 mV  (limit -65 .. 1 mV)
+    Li-ion cell, 3.8 V 150 mohm, 1 A x 0.6 ms: open circuit 3.8000 V, idle 3.7936 V, end of pulse 3.6477 V, dV from open circuit 152.3 mV, I x R 150.0 mV
+PASS  Li-ion cell, 3.8 V 150 mohm, 1 A x 0.6 ms: terminal voltage against open circuit minus I x R wanted: -2.251 mV  (limit -6.001 .. 6.001 mV)
+PASS     terminal voltage at idle against open circuit: -6.357 mV  (limit -65 .. 1 mV)
+    Li-ion pouch, 3.8 V 70 mohm, 1 A x 8 ms, burden compensation on: open circuit 3.8000 V, idle 3.7996 V, end of pulse 3.7298 V, dV from open circuit 70.2 mV, I x R 70.0 mV
+PASS  Li-ion pouch, 3.8 V 70 mohm, 1 A x 8 ms, burden compensation on: terminal voltage against open circuit minus I x R wanted: -0.1973 mV  (limit -5 .. 5 mV)
+PASS     terminal voltage at idle against open circuit: -0.3582 mV  (limit -65 .. 1 mV)
+    Aged Li-ion cell, 3.8 V 1 ohm, 1 A x 2 ms: open circuit 3.8000 V, idle 3.7420 V, end of pulse 2.8157 V, dV from open circuit 984.3 mV, I x R 1000.0 mV
+PASS  Aged Li-ion cell, 3.8 V 1 ohm, 1 A x 2 ms: terminal voltage against open circuit minus I x R wanted: 15.73 mV  (limit -40 .. 40 mV)
+PASS     terminal voltage at idle against open circuit: -57.96 mV  (limit -65 .. 1 mV)
+    locked, 10 uA to 100 mA and back, 0.8 V, 0.112 ohm, 0.0001 F: dip below the final value 18.69 mV, rise above the idle value 14.83 mV, distance from the final values later than 3 ms 0.00 mV, resistance 111.7 mohm
+    locked, 10 uA to 100 mA and back, 0.8 V, 0.112 ohm, 0.00047 F: dip below the final value 11.69 mV, rise above the idle value 8.79 mV, distance from the final values later than 3 ms 1.32 mV, resistance 111.7 mohm
+    locked, 10 uA to 100 mA and back, 1.2 V, 0.112 ohm, 0.0001 F: dip below the final value 16.74 mV, rise above the idle value 13.88 mV, distance from the final values later than 3 ms 0.00 mV, resistance 111.9 mohm
+    locked, 10 uA to 100 mA and back, 1.2 V, 0.112 ohm, 0.00047 F: dip below the final value 10.42 mV, rise above the idle value 8.25 mV, distance from the final values later than 3 ms 0.23 mV, resistance 111.9 mohm
+    locked, 10 uA to 100 mA and back, 3.8 V, 0.15 ohm, 0.0001 F: dip below the final value 10.71 mV, rise above the idle value 9.96 mV, distance from the final values later than 3 ms 0.00 mV, resistance 150.8 mohm
+    locked, 10 uA to 100 mA and back, 3.8 V, 0.15 ohm, 0.00047 F: dip below the final value 5.81 mV, rise above the idle value 5.42 mV, distance from the final values later than 3 ms 0.00 mV, resistance 150.8 mohm
+PASS  Range locked, 10 uA to 100 mA and back, 100 and 470 uF, 0.8 to 3.8 V: largest dip below the final value: 18.69 mV  (limit <= 25 mV)
+PASS     largest rise above the idle value after the pulse: 14.83 mV  (limit <= 25 mV)
+PASS     still away from the final value 3 ms after an edge: 1.322 mV  (limit <= 2 mV)
+    R=0.06 compensation 0 C=10uF I=1.0: undershoot below the final value 152.0 mV, movement over the last 10 % 0.08 mV (regulator node 0.08)
+    R=0.06 compensation 0 C=47uF I=1.0: undershoot below the final value 147.0 mV, movement over the last 10 % 0.08 mV (regulator node 0.08)
+    R=0.06 compensation 0 C=100uF I=1.0: undershoot below the final value 153.6 mV, movement over the last 10 % 0.09 mV (regulator node 0.09)
+    R=0.06 compensation 0 C=470uF I=1.0: undershoot below the final value 41.8 mV, movement over the last 10 % 0.10 mV (regulator node 0.08)
+    R=0.112 compensation 0 C=10uF I=1.0: undershoot below the final value 103.9 mV, movement over the last 10 % 0.08 mV (regulator node 0.08)
+    R=0.112 compensation 0 C=47uF I=1.0: undershoot below the final value 105.1 mV, movement over the last 10 % 0.08 mV (regulator node 0.08)
+    R=0.112 compensation 0 C=100uF I=1.0: undershoot below the final value 87.2 mV, movement over the last 10 % 0.09 mV (regulator node 0.09)
+    R=0.112 compensation 0 C=470uF I=1.0: undershoot below the final value 23.9 mV, movement over the last 10 % 0.14 mV (regulator node 0.09)
+    R=0.3 compensation 0 C=10uF I=1.0: undershoot below the final value 43.6 mV, movement over the last 10 % 0.09 mV (regulator node 0.08)
+    R=0.3 compensation 0 C=47uF I=1.0: undershoot below the final value 32.9 mV, movement over the last 10 % 0.09 mV (regulator node 0.08)
+    R=0.3 compensation 0 C=100uF I=1.0: undershoot below the final value 26.0 mV, movement over the last 10 % 0.11 mV (regulator node 0.09)
+    R=0.3 compensation 0 C=470uF I=1.0: undershoot below the final value 1.9 mV, movement over the last 10 % 0.28 mV (regulator node 0.11)
+    R=1 compensation 0 C=10uF I=1.0: undershoot below the final value 33.5 mV, movement over the last 10 % 0.09 mV (regulator node 0.09)
+    R=1 compensation 0 C=47uF I=1.0: undershoot below the final value 11.9 mV, movement over the last 10 % 0.14 mV (regulator node 0.10)
+    R=1 compensation 0 C=100uF I=1.0: undershoot below the final value 1.5 mV, movement over the last 10 % 0.27 mV (regulator node 0.14)
+    R=1 compensation 0 C=470uF I=1.0: undershoot below the final value 0.2 mV, movement over the last 10 % 0.37 mV (regulator node 0.00)
+    R=10 compensation 0 C=10uF I=0.2: undershoot below the final value 0.0 mV, movement over the last 10 % 0.03 mV (regulator node 0.07)
+    R=10 compensation 0 C=47uF I=0.2: undershoot below the final value 0.3 mV, movement over the last 10 % 0.78 mV (regulator node 0.00)
+    R=10 compensation 0 C=100uF I=0.2: undershoot below the final value 0.3 mV, movement over the last 10 % 0.80 mV (regulator node 0.00)
+    R=10 compensation 0 C=470uF I=0.2: undershoot below the final value 0.4 mV, movement over the last 10 % 0.81 mV (regulator node 0.00)
+    R=0.02 compensation 1 C=10uF I=1.0: undershoot below the final value 193.8 mV, movement over the last 10 % 0.00 mV (regulator node 0.00)
+    R=0.02 compensation 1 C=47uF I=1.0: undershoot below the final value 147.3 mV, movement over the last 10 % 0.00 mV (regulator node 0.00)
+    R=0.02 compensation 1 C=100uF I=1.0: undershoot below the final value 182.8 mV, movement over the last 10 % 0.00 mV (regulator node 0.00)
+    R=0.02 compensation 1 C=470uF I=1.0: undershoot below the final value 52.5 mV, movement over the last 10 % 0.00 mV (regulator node 0.00)
+    R=0.07 compensation 1 C=10uF I=1.0: undershoot below the final value 141.5 mV, movement over the last 10 % 0.00 mV (regulator node 0.00)
+    R=0.07 compensation 1 C=47uF I=1.0: undershoot below the final value 96.4 mV, movement over the last 10 % 0.00 mV (regulator node 0.00)
+    R=0.07 compensation 1 C=100uF I=1.0: undershoot below the final value 130.2 mV, movement over the last 10 % 0.00 mV (regulator node 0.00)
+    R=0.07 compensation 1 C=470uF I=1.0: undershoot below the final value 35.1 mV, movement over the last 10 % 0.00 mV (regulator node 0.00)
+    R=0.3 compensation 1 C=10uF I=1.0: undershoot below the final value 83.2 mV, movement over the last 10 % 0.00 mV (regulator node 0.00)
+    R=0.3 compensation 1 C=47uF I=1.0: undershoot below the final value 40.5 mV, movement over the last 10 % 0.00 mV (regulator node 0.00)
+    R=0.3 compensation 1 C=100uF I=1.0: undershoot below the final value 61.7 mV, movement over the last 10 % 0.00 mV (regulator node 0.00)
+    R=0.3 compensation 1 C=470uF I=1.0: undershoot below the final value 11.6 mV, movement over the last 10 % 0.00 mV (regulator node 0.00)
+PASS  10-470 uF, 20 mohm to 10 ohm: worst undershoot past the settled droop: 193.8 mV  (limit <= 260 mV)
+PASS  10-470 uF, 20 mohm to 10 ohm: movement of the regulator when settled: 0.1437 mV  (limit <= 3 mV)
+PASS  10-470 uF, 20 mohm to 10 ohm: movement of the terminal when settled: 0.8065 mV  (limit <= 3 mV)
+PASS  30 ohm into 470 uF after eight time constants (107 ms): resistance at the terminal: 28.46 ohm  (limit 27.89 .. 29.03 ohm)
+PASS     undershoot past the final value: 0.04005 mV  (limit <= 5 mV)
+PASS     part of the droop reached after one time constant (0.632 for a pure R and C): 0.6349   (limit 0.58 .. 0.68 )
+PASS  100 ohm into 470 uF after eight time constants (378 ms): resistance at the terminal: 100.6 ohm  (limit 98.54 .. 102.6 ohm)
+PASS     undershoot past the final value: 0.0405 mV  (limit <= 5 mV)
+PASS     part of the droop reached after one time constant (0.632 for a pure R and C): 0.6475   (limit 0.58 .. 0.68 )
+PASS  220 ohm into 470 uF after eight time constants (851 ms): resistance at the terminal: 226.3 ohm  (limit 221.8 .. 230.8 ohm)
+PASS     undershoot past the final value: 0.04474 mV  (limit <= 5 mV)
+PASS     part of the droop reached after one time constant (0.632 for a pure R and C): 0.6335   (limit 0.58 .. 0.68 )
+    150 mohm setting, 1 mA to 100 mA, range lock off: 572 mohm, because the pulse stays in a lower range (firmware rule: lock the range while a bank is in use)
+PASS  150 mohm setting, 1 mA to 100 mA, range lock on: incremental resistance: 150.8 mohm  (limit 140 .. 160 mohm)
+PASS     extra dip 0.2 ms after the edge while the regulator catches up: 4.391 mV  (limit <= 25 mV)
+PASS     range during the whole pulse: 5   (limit 5 .. 5 )
+PASS  150 mohm setting, 1 mA to 1000 mA, range lock on: incremental resistance: 150.7 mohm  (limit 140 .. 160 mohm)
+PASS     extra dip 0.2 ms after the edge while the regulator catches up: 14.11 mV  (limit <= 25 mV)
+PASS     range during the whole pulse: 5   (limit 5 .. 5 )
+PASS  150 mohm setting, 1 mA to 100 mA, burden compensation on, range lock on: incremental resistance: 148.8 mohm  (limit 140 .. 160 mohm)
+PASS     extra dip 0.2 ms after the edge while the regulator catches up: 8.278 mV  (limit <= 70 mV)
+PASS     range during the whole pulse: 5   (limit 5 .. 5 )
+PASS  150 mohm setting, 1 mA to 1000 mA, burden compensation on, range lock on: incremental resistance: 148.7 mohm  (limit 140 .. 160 mohm)
+PASS     extra dip 0.2 ms after the edge while the regulator catches up: 53.11 mV  (limit <= 70 mV)
+PASS     range during the whole pulse: 5   (limit 5 .. 5 )

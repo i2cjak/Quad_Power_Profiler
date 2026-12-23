@@ -1,0 +1,45 @@
+    one channel, s5: 1.65 W; Q201 0.680, U203 0.526, R222 0.164, L201 0.127, Q202 0.065, R254 0.041, R235 0.007
+    one channel, s08: 1.39 W; Q201 0.663, U203 0.458, L201 0.123, Q202 0.063, R254 0.041, R235 0.007, R266 0.007
+    one channel, a5: 0.11 W; R254 0.041, R285 0.011, R235 0.007, R266 0.007, Q203 0.005, Q204 0.005, R215 0.005
+    one channel, idle: 0.32 W; R222 0.164, U203 0.061, L201 0.050, Q201 0.025, R235 0.007, R266 0.007, R271 0.003
+    one channel, bank: 1.24 W; Q201 0.525, U203 0.356, R222 0.164, L201 0.093, Q202 0.042, R254 0.022, R235 0.007
+    hardest bank setting: 5.0 V, 6.22 ohm, 0.74 A, branches (8, 9, 10, 11, 12), 3.42 W, hardest-worked branch 88 % of its rating
+PASS  Check of the method: AON7544 on the test board of its maker, 60 K/W typical, 75 K/W at most: 60.91 K/W  (limit 50 .. 75 K/W)
+PASS  The same, both battery banks at the limit of rule 12: heat that leaves the case against heat made: 100 %  (limit 99.9 .. 100.1 %)
+    {"case": "Idle, four channels on without a load", "ambient": 25, "watt": 3.8321286923587037, "lid": 31.220326880620803, "base": 31.503781004952543, "board": 53.4054920211056, "fet": [38.313057078503334, "Q401"], "buck": [54.67500526472901, "U1203"], "bank": [NaN, ""], "lm": 41.61574427037692, "mcu": 46.173160247363285, "reg": 55.85967345836542, "cap": 33.03849167839775}
+    {"case": "Four channels, ammeter, 1 A", "ambient": 25, "watt": 2.990725366681476, "lid": 29.956302891907285, "base": 30.187140023688585, "board": 50.51600713522578, "fet": [34.62862625226256, "Q509"], "buck": [51.41444361192492, "U1203"], "bank": [NaN, ""], "lm": 38.635325130753245, "mcu": 43.40317918728891, "reg": 52.96733768364584, "cap": 31.802554416725684}
+    {"case": "Four channels, source, 0.8 V, 1 A", "ambient": 25, "watt": 8.125310630404018, "lid": 37.37910366209485, "base": 37.679544843761335, "board": 71.54309861843325, "fet": [65.40361202409792, "Q401"], "buck": [84.06512964809883, "U403"], "bank": [NaN, ""], "lm": 53.53742213509554, "mcu": 57.827267832260475, "reg": 68.06704634952769, "cap": 39.84029313315165}
+    {"case": "Channel 1 alone, source, 5 V, 1 A", "ambient": 25, "watt": 5.182647757543589, "lid": 33.72451281223607, "base": 33.703811409660545, "board": 60.42889853908849, "fet": [58.81918656190447, "Q201"], "buck": [75.4442070159202, "U203"], "bank": [NaN, ""], "lm": 43.57272121034606, "mcu": 47.824739709419134, "reg": 57.70844422519019, "cap": 34.68781437336372}
+    {"case": "Four channels, source, 5 V, 1 A", "ambient": 25, "watt": 9.374582970765976, "lid": 39.02316098749037, "base": 39.41423505849042, "board": 78.24287124046867, "fet": [69.68823757155383, "Q401"], "buck": [92.65151738496644, "U403"], "bank": [NaN, ""], "lm": 57.19052853937734, "mcu": 60.943410984118145, "reg": 72.01907683544306, "cap": 41.83445977586371}
+    {"case": "The same, both battery banks at the limit of rule 12", "ambient": 25, "watt": 15.335801160426618, "lid": 49.49646479547317, "base": 46.3005262283836, "board": 83.9968711358485, "fet": [75.92302470748143, "Q401"], "buck": [98.41914593548103, "U403"], "bank": [72.2722321483368, "R608"], "lm": 63.05430016932053, "mcu": 66.49440054140808, "reg": 77.44237717248461, "cap": 51.94556626918563}
+    {"case": "The same, both battery banks at the limit of rule 12", "ambient": 40, "watt": 15.335801160426618, "lid": 63.51508159866427, "base": 60.361508078144595, "board": 96.95910805318101, "fet": [89.3038535655864, "Q401"], "buck": [111.39383828043918, "U403"], "bank": [86.23252375983026, "R608"], "lm": 76.14131041000417, "mcu": 79.56128316964873, "reg": 90.23047620246803, "cap": 65.77416833080491}
+    {"case": "Four channels, source, 5 V, 1 A", "ambient": 40, "watt": 9.374582970765976, "lid": 53.35250210912699, "base": 53.76451214675325, "board": 91.44053840140293, "fet": [83.32757225768779, "Q401"], "buck": [105.8621474014841, "U403"], "bank": [NaN, ""], "lm": 70.52156060364331, "mcu": 74.24935013016358, "reg": 85.0294146927784, "cap": 55.800409891976415}
+PASS  Four channels, source, 5 V, 1 A, 40 C room: hottest point of the case: 53.35 C  (limit <= 70 C)
+PASS     hottest transistor (Q401, 150 C allowed): 83.33 C  (limit <= 150 C)
+PASS     hottest converter (U403, 125 C allowed): 105.9 C  (limit <= 125 C)
+PASS     12 V regulator (125 C allowed): 85.03 C  (limit <= 125 C)
+PASS     MCU (105 C allowed): 74.25 C  (limit <= 105 C)
+PASS     capacitors at VIN (105 C allowed): 55.8 C  (limit <= 105 C)
+    warmest LM339 or LM393 in a 40 C room: 70.5 C at the board; their makers give 0 to 70 C of air
+PASS  The same, both battery banks at the limit of rule 12, 40 C room: hottest point of the case: 63.52 C  (limit <= 70 C)
+PASS     hottest transistor (Q401, 150 C allowed): 89.3 C  (limit <= 150 C)
+PASS     hottest converter (U403, 125 C allowed): 111.4 C  (limit <= 125 C)
+PASS     hottest battery resistor, film (R608, 155 C allowed): 86.23 C  (limit <= 155 C)
+PASS     12 V regulator (125 C allowed): 90.23 C  (limit <= 125 C)
+PASS     MCU (105 C allowed): 79.56 C  (limit <= 105 C)
+PASS     capacitors at VIN (105 C allowed): 65.77 C  (limit <= 105 C)
+    warmest LM339 or LM393 in a 40 C room: 76.1 C at the board; their makers give 0 to 70 C of air
+PASS  Hottest case with cells of 0.5 mm instead of 1 mm: largest change of a temperature (transistor, converter, resistor, regulator, lid): 0.9447 K  (limit <= 5 K)
+PASS  The same, both battery banks at the limit of rule 12, 25 C room: hottest point of the case: 49.5 C  (limit <= 60 C)
+PASS  Four channels, source, 5 V, 1 A: highest room temperature with every LM339 and LM393 at 70 C or less: 39.41 C  (limit >= 30 C)
+PASS  The same, both battery banks at the limit of rule 12: highest room temperature with every LM339 and LM393 at 70 C or less: 32.96 C  (limit >= 30 C)
+PASS  Four channels, source, 5 V, 1 A: warm-up of the amplifiers, their resistors, the reference and the shunts against idle, warmest (U405): 16.83 K  (limit <= 25 K)
+PASS  The same, both battery banks at the limit of rule 12: warm-up of the amplifiers, their resistors, the reference and the shunts against idle, warmest (R254): 23.76 K  (limit <= 25 K)
+PASS  Channel 1 alone, source, 5 V, 1 A: warm-up of its amplifiers: 9.212 K  (limit <= 25 K)
+PASS     while the MCU, whose thermometer rule 17 uses, warms up by: 1.652 K  (limit <= 5 K)
+PASS     amplifiers of channels 2 to 4: 2.664 K  (limit <= 5 K)
+PASS  Warm-up from cold: 63 % of the final temperature after: 19.26 min  (limit 10 .. 120 min)
+PASS     90 % after: 46.81 min  (limit 20 .. 300 min)
+PASS  Ammeter shorted: 3.6 W in one pass transistor for 50 ms, six times as long as until the latch opens: junction: 77.19 C  (limit <= 150 C)
+PASS  Short behind the 6.2 ohm branch: 3.9 W for 0.4 s, until the firmware ends it (tb20): film: 95.02 C  (limit <= 155 C)
+PASS  Short behind the 12 ohm branch: 2.2 W more for 1 s: film: 109.4 C  (limit <= 155 C)

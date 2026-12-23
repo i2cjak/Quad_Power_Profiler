@@ -1,0 +1,4 @@
+# binary waveforms of a running simulation; every test deletes its own when done
+out/*.raw
+models/*.lib.[0-9]*
+__pycache__/

@@ -1,0 +1,59 @@
+    channel 1 src: /Channel 1/VBUCK L201 to Q201: 1.20 mOhm, up to 0.43 A/mm
+    channel 1 src: Net-(Q201-S-Pad1) Q201 to Q202: 0.29 mOhm, up to 0.85 A/mm
+    channel 1 src: /Channel 1/VREG Q202 to Q209: 4.21 mOhm, up to 0.53 A/mm
+    channel 1 amm: /VIN1 J1001 to Q203: 3.97 mOhm, up to 0.24 A/mm
+    channel 1 amm: Net-(Q203-S-Pad1) Q203 to Q204: 0.30 mOhm, up to 0.84 A/mm
+    channel 1 amm: /Channel 1/VREG Q204 to Q209: 2.61 mOhm, up to 0.51 A/mm
+    channel 1 both: Net-(Q209-D) Q209 to R254: 0.22 mOhm, up to 0.33 A/mm
+    channel 1 both: /VSNS1 R254 to Q601: 1.60 mOhm, up to 0.41 A/mm
+    channel 1 both: /VISO1 Q601 to Q213: 3.15 mOhm, up to 0.63 A/mm
+    channel 1 both: Net-(Q213-S-Pad1) Q213 to Q214: 0.34 mOhm, up to 0.70 A/mm
+    channel 1 both: /VOUT1 Q214 to J1002: 1.33 mOhm, up to 0.36 A/mm
+    channel 2 src: /Channel 2/VBUCK L301 to Q301: 1.20 mOhm, up to 0.43 A/mm
+    channel 2 src: Net-(Q301-S-Pad1) Q301 to Q302: 0.30 mOhm, up to 0.84 A/mm
+    channel 2 src: /Channel 2/VREG Q302 to Q309: 4.20 mOhm, up to 0.53 A/mm
+    channel 2 amm: /VIN2 J1006 to Q303: 3.97 mOhm, up to 0.24 A/mm
+    channel 2 amm: Net-(Q303-S-Pad1) Q303 to Q304: 0.29 mOhm, up to 0.85 A/mm
+    channel 2 amm: /Channel 2/VREG Q304 to Q309: 2.61 mOhm, up to 0.51 A/mm
+    channel 2 both: Net-(Q309-D) Q309 to R354: 0.22 mOhm, up to 0.33 A/mm
+    channel 2 both: /VSNS2 R354 to Q701: 1.60 mOhm, up to 0.41 A/mm
+    channel 2 both: /VISO2 Q701 to Q313: 3.22 mOhm, up to 0.63 A/mm
+    channel 2 both: Net-(Q313-S-Pad1) Q313 to Q314: 0.28 mOhm, up to 0.85 A/mm
+    channel 2 both: /VOUT2 Q314 to J1007: 1.33 mOhm, up to 0.36 A/mm
+    channel 3 src: /Channel 3/VBUCK L401 to Q401: 1.20 mOhm, up to 0.43 A/mm
+    channel 3 src: Net-(Q401-S-Pad1) Q401 to Q402: 0.29 mOhm, up to 0.85 A/mm
+    channel 3 src: /Channel 3/VREG Q402 to Q409: 4.21 mOhm, up to 0.53 A/mm
+    channel 3 amm: /VIN3 J1011 to Q403: 3.94 mOhm, up to 0.24 A/mm
+    channel 3 amm: Net-(Q403-S-Pad1) Q403 to Q404: 0.30 mOhm, up to 0.84 A/mm
+    channel 3 amm: /Channel 3/VREG Q404 to Q409: 2.61 mOhm, up to 0.51 A/mm
+    channel 3 both: Net-(Q409-D) Q409 to R454: 0.22 mOhm, up to 0.33 A/mm
+    channel 3 both: /VSNS3 R454 to Q413: 2.35 mOhm, up to 0.59 A/mm
+    channel 3 both: Net-(Q413-S-Pad1) Q413 to Q414: 0.34 mOhm, up to 0.88 A/mm
+    channel 3 both: /VOUT3 Q414 to J1012: 1.33 mOhm, up to 0.36 A/mm
+    channel 4 src: /Channel 4/VBUCK L501 to Q501: 1.20 mOhm, up to 0.44 A/mm
+    channel 4 src: Net-(Q501-S-Pad1) Q501 to Q502: 0.30 mOhm, up to 0.84 A/mm
+    channel 4 src: /Channel 4/VREG Q502 to Q509: 4.20 mOhm, up to 0.53 A/mm
+    channel 4 amm: /VIN4 J1016 to Q503: 3.94 mOhm, up to 0.24 A/mm
+    channel 4 amm: Net-(Q503-S-Pad1) Q503 to Q504: 0.29 mOhm, up to 0.85 A/mm
+    channel 4 amm: /Channel 4/VREG Q504 to Q509: 2.60 mOhm, up to 0.51 A/mm
+    channel 4 both: Net-(Q509-D) Q509 to R554: 0.22 mOhm, up to 0.33 A/mm
+    channel 4 both: /VSNS4 R554 to Q513: 2.35 mOhm, up to 0.59 A/mm
+    channel 4 both: Net-(Q513-S-Pad1) Q513 to Q514: 0.28 mOhm, up to 0.85 A/mm
+    channel 4 both: /VOUT4 Q514 to J1017: 1.33 mOhm, up to 0.36 A/mm
+PASS  Copper of the channel in ammeter mode, socket VIN to socket VOUT without the parts, worst channel, 1 A: 13.52 mV  (limit <= 15 mV)
+PASS     source mode, converter coil to socket VOUT: 12.35 mV  (limit <= 20 mV)
+PASS     part of it after the last transistor, at the socket VOUT: 1.33 mV  (limit <= 5 mV)
+PASS  Highest current density at 1 A, 99.9 % of the copper of each net: 0.8798 A/mm  (limit <= 2 A/mm)
+PASS  Ground from the socket GND to the USB-C port, 1 A, channel 1 or 4: 1.974 mV  (limit <= 5 mV)
+    1 A on channel 1 at 5.0 V: converters 1 to 4 see their ground [-28.  -14.5 -35.   36.6] uV above that of the offset reference
+    1 A on channel 2 at 5.0 V: converters 1 to 4 see their ground [  18.6 -117.2  -18.    85.6] uV above that of the offset reference
+    1 A on channel 3 at 5.0 V: converters 1 to 4 see their ground [   2.7  -81.6 -251.9   39.4] uV above that of the offset reference
+    1 A on channel 4 at 5.0 V: converters 1 to 4 see their ground [  1.  -44.1 -75.1 -30.5] uV above that of the offset reference
+    1 A on channel 1 at 0.8 V: converters 1 to 4 see their ground [-50.9  81.3 160.2 201.2] uV above that of the offset reference
+    1 A on channel 2 at 0.8 V: converters 1 to 4 see their ground [ 23.4 -95.8 119.3 195.3] uV above that of the offset reference
+    1 A on channel 3 at 0.8 V: converters 1 to 4 see their ground [   2.7  -71.  -311.9    3.7] uV above that of the offset reference
+    1 A on channel 4 at 0.8 V: converters 1 to 4 see their ground [   0.8  -25.7 -101.  -201.3] uV above that of the offset reference
+    1 A on channel all at 5.0 V: converters 1 to 4 see their ground [  -5.7 -257.5 -380.3  130.5] uV above that of the offset reference
+PASS  Ground of a converter against the offset reference, 1 A on one other channel: 201.2 uV  (limit <= 250 uV)
+PASS     the three other channels together: 400.2 uV  (limit <= 500 uV)
+PASS     the same as a current in range 1 (1 kohm): 7.898 nA  (limit <= 20 nA)

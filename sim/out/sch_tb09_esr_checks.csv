@@ -1,0 +1,66 @@
+testbench,check,result,limit,verdict
+sch_tb09_esr,"Setting grid of rule 11 at the terminal, 27 units, setpoints 0.8 to 5 V, 0.12 to 1 ohm: largest gap to the wanted value",2 %,<= 2.01 %,PASS
+sch_tb09_esr,   settings that need burden compensation or are refused,0 ,<= 0 ,PASS
+sch_tb09_esr,"Setting grid of rule 11 at the terminal, 27 units, setpoints 0.8 to 5 V, 1 to 10 ohm: largest gap to the wanted value",3.309 %,<= 3.4 %,PASS
+sch_tb09_esr,   settings that need burden compensation or are refused,0 ,<= 0 ,PASS
+sch_tb09_esr,"Setting grid of rule 11 at the terminal, 27 units, setpoints 0.8 to 5 V, 10 to 50 ohm: largest gap to the wanted value",9.642 %,<= 9.7 %,PASS
+sch_tb09_esr,   settings that need burden compensation or are refused,0 ,<= 0 ,PASS
+sch_tb09_esr,"Setting grid of rule 11 at the terminal, 27 units, setpoints 0.8 to 5 V, 50 to 220 ohm: largest gap to the wanted value",37.48 %,<= 38 %,PASS
+sch_tb09_esr,   settings that need burden compensation or are refused,0 ,<= 0 ,PASS
+sch_tb09_esr,"   0.075 to 0.119 ohm, with compensation where the unit needs it, setpoints up to 4.2 V: largest gap",2 %,<= 2.01 %,PASS
+sch_tb09_esr,   settings that are refused,0 ,<= 0 ,PASS
+sch_tb09_esr,"Real units, 304 with resistors within their tolerance and switches of 12 to 25 mohm, 0.13 to 1 ohm: largest step from a wanted value to the next setting (the rule itself accepts 2 %)",1.695 %,<= 2 %,PASS
+sch_tb09_esr,   1 to 10 ohm,3.869 %,<= 4 %,PASS
+sch_tb09_esr,   10 to 50 ohm,10.15 %,<= 10.5 %,PASS
+sch_tb09_esr,   50 to 220 ohm,38.29 %,<= 39 %,PASS
+sch_tb09_esr,   lowest value that every one of them reaches with compensation,76.64 mohm,<= 80 mohm,PASS
+sch_tb09_esr,   worst wishes where rule 11 does not take the nearest setting,0 ,<= 0 ,PASS
+sch_tb09_esr,"Calibration of rule 16, from readings at the terminal alone, on a unit with resistors up to 1 % off and 4 mohm more in three branches: largest error of a branch",0.5966 %,<= 1.5 %,PASS
+sch_tb09_esr,   path of the unit,58.08 mohm,50 .. 65 mohm,PASS
+sch_tb09_esr,   what compensation leaves of it,11.21 mohm,3.5 .. 18.5 mohm,PASS
+sch_tb09_esr,"   13 settings of rule 11 with that calibration, 0.12 to 220 ohm, without compensation: resistance in the circuit against what the instrument reports",0.01954 %,<= 1 %,PASS
+sch_tb09_esr,"   against the wanted value, up to 10 ohm",2.861 %,<= 4 %,PASS
+sch_tb09_esr,"   5 settings of rule 11 with that calibration, 0.075 to 0.11 ohm, with compensation: resistance in the circuit against what the instrument reports",0.01035 %,<= 2 %,PASS
+sch_tb09_esr,"   against the wanted value, up to 10 ohm",2.005 %,<= 4 %,PASS
+sch_tb09_esr,"Resistance at the terminal up to 1 ohm, compensation off: largest distance from the calculated value",2.509 mohm,<= 5 mohm,PASS
+sch_tb09_esr,"Resistance at the terminal above 1 ohm, compensation off: largest distance from the calculated value",0.07156 %,<= 2 %,PASS
+sch_tb09_esr,"Resistance at the terminal up to 1 ohm, compensation on: largest distance from the calculated value",1.547 mohm,<= 5 mohm,PASS
+sch_tb09_esr,"Resistance at the terminal above 1 ohm, compensation on: largest distance from the calculated value",0.005466 %,<= 2 %,PASS
+sch_tb09_esr,"Lowest resistance at the terminal, bank bypassed, compensation off",62.81 mohm,<= 65 mohm,PASS
+sch_tb09_esr,"Coin cell, 3.0 V 10 ohm, 15 mA x 3 ms: terminal voltage against open circuit minus I x R wanted",-1.623 mV,-6 .. 6 mV,PASS
+sch_tb09_esr,   terminal voltage at idle against open circuit,-7.646 mV,-65 .. 1 mV,PASS
+sch_tb09_esr,"Two alkaline cells, 3.0 V 0.5 ohm, 500 mA x 2 ms: terminal voltage against open circuit minus I x R wanted",3.248 mV,-10 .. 10 mV,PASS
+sch_tb09_esr,   terminal voltage at idle against open circuit,-4.16 mV,-65 .. 1 mV,PASS
+sch_tb09_esr,"Li-ion cell, 3.8 V 150 mohm, 1 A x 0.6 ms: terminal voltage against open circuit minus I x R wanted",-2.251 mV,-6.001 .. 6.001 mV,PASS
+sch_tb09_esr,   terminal voltage at idle against open circuit,-6.357 mV,-65 .. 1 mV,PASS
+sch_tb09_esr,"Li-ion pouch, 3.8 V 70 mohm, 1 A x 8 ms, burden compensation on: terminal voltage against open circuit minus I x R wanted",-0.1973 mV,-5 .. 5 mV,PASS
+sch_tb09_esr,   terminal voltage at idle against open circuit,-0.3582 mV,-65 .. 1 mV,PASS
+sch_tb09_esr,"Aged Li-ion cell, 3.8 V 1 ohm, 1 A x 2 ms: terminal voltage against open circuit minus I x R wanted",15.73 mV,-40 .. 40 mV,PASS
+sch_tb09_esr,   terminal voltage at idle against open circuit,-57.96 mV,-65 .. 1 mV,PASS
+sch_tb09_esr,"Range locked, 10 uA to 100 mA and back, 100 and 470 uF, 0.8 to 3.8 V: largest dip below the final value",18.69 mV,<= 25 mV,PASS
+sch_tb09_esr,   largest rise above the idle value after the pulse,14.83 mV,<= 25 mV,PASS
+sch_tb09_esr,   still away from the final value 3 ms after an edge,1.322 mV,<= 2 mV,PASS
+sch_tb09_esr,"10-470 uF, 20 mohm to 10 ohm: worst undershoot past the settled droop",193.8 mV,<= 260 mV,PASS
+sch_tb09_esr,"10-470 uF, 20 mohm to 10 ohm: movement of the regulator when settled",0.1437 mV,<= 3 mV,PASS
+sch_tb09_esr,"10-470 uF, 20 mohm to 10 ohm: movement of the terminal when settled",0.8065 mV,<= 3 mV,PASS
+sch_tb09_esr,30 ohm into 470 uF after eight time constants (107 ms): resistance at the terminal,28.46 ohm,27.89 .. 29.03 ohm,PASS
+sch_tb09_esr,   undershoot past the final value,0.04005 mV,<= 5 mV,PASS
+sch_tb09_esr,   part of the droop reached after one time constant (0.632 for a pure R and C),0.6349 ,0.58 .. 0.68 ,PASS
+sch_tb09_esr,100 ohm into 470 uF after eight time constants (378 ms): resistance at the terminal,100.6 ohm,98.54 .. 102.6 ohm,PASS
+sch_tb09_esr,   undershoot past the final value,0.0405 mV,<= 5 mV,PASS
+sch_tb09_esr,   part of the droop reached after one time constant (0.632 for a pure R and C),0.6475 ,0.58 .. 0.68 ,PASS
+sch_tb09_esr,220 ohm into 470 uF after eight time constants (851 ms): resistance at the terminal,226.3 ohm,221.8 .. 230.8 ohm,PASS
+sch_tb09_esr,   undershoot past the final value,0.04474 mV,<= 5 mV,PASS
+sch_tb09_esr,   part of the droop reached after one time constant (0.632 for a pure R and C),0.6335 ,0.58 .. 0.68 ,PASS
+sch_tb09_esr,"150 mohm setting, 1 mA to 100 mA, range lock on: incremental resistance",150.8 mohm,140 .. 160 mohm,PASS
+sch_tb09_esr,   extra dip 0.2 ms after the edge while the regulator catches up,4.391 mV,<= 25 mV,PASS
+sch_tb09_esr,   range during the whole pulse,5 ,5 .. 5 ,PASS
+sch_tb09_esr,"150 mohm setting, 1 mA to 1000 mA, range lock on: incremental resistance",150.7 mohm,140 .. 160 mohm,PASS
+sch_tb09_esr,   extra dip 0.2 ms after the edge while the regulator catches up,14.11 mV,<= 25 mV,PASS
+sch_tb09_esr,   range during the whole pulse,5 ,5 .. 5 ,PASS
+sch_tb09_esr,"150 mohm setting, 1 mA to 100 mA, burden compensation on, range lock on: incremental resistance",148.8 mohm,140 .. 160 mohm,PASS
+sch_tb09_esr,   extra dip 0.2 ms after the edge while the regulator catches up,8.278 mV,<= 70 mV,PASS
+sch_tb09_esr,   range during the whole pulse,5 ,5 .. 5 ,PASS
+sch_tb09_esr,"150 mohm setting, 1 mA to 1000 mA, burden compensation on, range lock on: incremental resistance",148.7 mohm,140 .. 160 mohm,PASS
+sch_tb09_esr,   extra dip 0.2 ms after the edge while the regulator catches up,53.11 mV,<= 70 mV,PASS
+sch_tb09_esr,   range during the whole pulse,5 ,5 .. 5 ,PASS

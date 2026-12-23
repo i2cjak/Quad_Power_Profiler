@@ -1,0 +1,7 @@
+testbench,check,result,limit,verdict
+sch_tb19_event_capture,"Events of 75 ns, 200 ns and 5 us at 40 places between two samples, both comparators with their real loads, seven corners from 0 to 60 C, 1680 in all: lost",0 ,<= 0 ,PASS
+sch_tb19_event_capture,"   lowest voltage a 75 ns event reaches at the gate, slowest corner (falling threshold 0.61 V at least)",0.5402 V,<= 0.58 V,PASS
+sch_tb19_event_capture,   shortest time EVT is surely high (one sample period is 10 us),11.51 us,>= 11 us,PASS
+sch_tb19_event_capture,   events first seen more than one sample late,0 ,<= 0 ,PASS
+sch_tb19_event_capture,"   a second 75 ns event 12 or 25 us after the first, 480 pairs: second one lost",0 ,<= 0 ,PASS
+sch_tb19_event_capture,"   samples after a 75 or 200 ns event until the flag is surely gone again, most",11 ,<= 11 ,PASS

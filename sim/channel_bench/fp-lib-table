@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "QPP") (type "KiCad") (uri "${KIPRJMOD}/../../boards/quad_power_profiler/QPP.pretty") (options "") (descr "Quad Power Profiler project footprints"))
+)

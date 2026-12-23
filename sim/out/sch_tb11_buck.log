@@ -1,0 +1,45 @@
+loop (9, 1.55, 0.3, 12) fc 27972 Hz pm 110.2 gm None
+loop (9, 1.55, 0.3, 20) fc 14941 Hz pm 98.2 gm None
+loop (9, 1.55, 1.0, 12) fc 27532 Hz pm 116.1 gm None
+loop (9, 1.55, 1.0, 20) fc 14719 Hz pm 104.8 gm None
+loop (9, 4.05, 0.3, 12) fc 28010 Hz pm 108.7 gm None
+loop (9, 4.05, 0.3, 20) fc 14960 Hz pm 96.4 gm None
+loop (9, 4.05, 1.0, 12) fc 27944 Hz pm 110.9 gm None
+loop (9, 4.05, 1.0, 20) fc 14927 Hz pm 99.0 gm None
+loop (9, 5.75, 0.3, 12) fc 28013 Hz pm 108.4 gm None
+loop (9, 5.75, 0.3, 20) fc 14962 Hz pm 96.1 gm None
+loop (9, 5.75, 1.0, 12) fc 27980 Hz pm 110.0 gm None
+loop (9, 5.75, 1.0, 20) fc 14945 Hz pm 97.9 gm None
+loop (15, 1.55, 0.3, 12) fc 27972 Hz pm 110.2 gm None
+loop (15, 1.55, 0.3, 20) fc 14941 Hz pm 98.2 gm None
+loop (15, 1.55, 1.0, 12) fc 27532 Hz pm 116.1 gm None
+loop (15, 1.55, 1.0, 20) fc 14719 Hz pm 104.8 gm None
+loop (15, 4.05, 0.3, 12) fc 28010 Hz pm 108.7 gm None
+loop (15, 4.05, 0.3, 20) fc 14960 Hz pm 96.4 gm None
+loop (15, 4.05, 1.0, 12) fc 27944 Hz pm 110.9 gm None
+loop (15, 4.05, 1.0, 20) fc 14927 Hz pm 99.0 gm None
+loop (15, 5.75, 0.3, 12) fc 28013 Hz pm 108.4 gm None
+loop (15, 5.75, 0.3, 20) fc 14962 Hz pm 96.1 gm None
+loop (15, 5.75, 1.0, 12) fc 27980 Hz pm 110.0 gm None
+loop (15, 5.75, 1.0, 20) fc 14945 Hz pm 97.9 gm None
+PASS  Lowest crossover (9-15 V in, 1.55-5.75 V out, 0.3-1 A, 2x12 to 2x20 uF): 14.72 kHz  (limit >= 5 kHz)
+PASS  Highest crossover: 28.01 kHz  (limit <= 100 kHz)
+PASS  Lowest phase margin: 96.09 deg  (limit >= 45 deg)
+PASS  Buck headroom above VREG, smallest at rest (0.8-5 V, 1 mA-1 A): 721.1 mV  (limit >= 550 mV)
+PASS  Buck headroom above VREG, largest at rest: 765 mV  (limit <= 900 mV)
+PASS  Heat in the pass stage at 1 A (largest headroom plus shunt path): 0.7819 W  (limit <= 1 W)
+PASS  0.8 V to 5 V setpoint step, 10 uF and 0.5 A: settling to 1 %: 4.169 ms  (limit <= 6 ms)
+PASS     overshoot: 2.955 mV  (limit <= 100 mV)
+PASS  5 V to 0.8 V step: settling to 20 mV: 4.666 ms  (limit <= 6 ms)
+PASS  0.8 V, 1000 mA: buck ripple: 4.078 mV pp  (limit <= 60 mV pp)
+PASS     ripple at the channel output: 0.09863 mV pp  (limit <= 5 mV pp)
+PASS     ripple of the current reading: 0.001005 % of load pp  (limit <= 2 % of load pp)
+PASS  3.3 V, 1000 mA: buck ripple: 5.948 mV pp  (limit <= 60 mV pp)
+PASS     ripple at the channel output: 0.2018 mV pp  (limit <= 5 mV pp)
+PASS     ripple of the current reading: 0.002756 % of load pp  (limit <= 2 % of load pp)
+PASS  5.0 V, 1000 mA: buck ripple: 6.638 mV pp  (limit <= 60 mV pp)
+PASS     ripple at the channel output: 0.24 mV pp  (limit <= 5 mV pp)
+PASS     ripple of the current reading: 0.005014 % of load pp  (limit <= 2 % of load pp)
+PASS  3.3 V, 20 mA: buck ripple: 3.336 mV pp  (limit <= 60 mV pp)
+PASS     ripple at the channel output: 0.006983 mV pp  (limit <= 5 mV pp)
+PASS     ripple of the current reading: 0.009564 % of load pp  (limit <= 2 % of load pp)

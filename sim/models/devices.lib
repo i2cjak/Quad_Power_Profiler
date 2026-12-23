@@ -1,0 +1,136 @@
+* Device models for the quad power profiler simulations.
+* MOSFETs are ngspice VDMOS fits to the typical datasheet values listed beside each one.
+* Behavioural ICs follow datasheet typical/limit figures; vendor macromodels live in models/vendor.
+
+* AON7544 30 V NFET: Vth 1.8, Rds 4.1m@10V 6.7m@4.5V, Ciss 951p, Coss 373p, Crss 62p
+.model AON7544 VDMOS nchan(Vto=1.85 Kp=100 Rd=2.3m Rs=0.5m Rg=1.5 lambda=0.02 ksubthres=0.055 mtriode=1
++ Cgs=0.89n Cgdmin=55p Cgdmax=0.7n a=0.5 Cjo=1.4n M=0.5 Vj=0.75 Is=2e-11 N=1.05 Rb=6m tt=10n BV=30)
+* AO3404A 30 V NFET, +-20 V gate: Vth 1.9, Rds 18m@10V 24m@4.5V, Ciss 680p, Coss 102p, Crss 77p
+.model AO3404A VDMOS nchan(Vto=1.9 Kp=60 Rd=12m Rs=3m Rg=3 lambda=0.02 ksubthres=0.05 mtriode=1
++ Cgs=0.6n Cgdmin=70p Cgdmax=0.3n a=0.5 Cjo=0.11n M=0.4 Vj=0.75 Is=1e-11 N=1.05 Rb=20m tt=10n BV=30)
+* 2N7002 60 V NFET: Vth 2.1, Rds 2.8@10V, Ciss 27p, Coss 11p, Crss 3p
+.model M2N7002 VDMOS nchan(Vto=2.1 Kp=0.25 Rd=1.6 Rs=0.4 Rg=30 lambda=0.02 ksubthres=0.08 mtriode=1
++ Cgs=24p Cgdmin=2.5p Cgdmax=15p a=0.5 Cjo=18p M=0.4 Vj=0.75 Is=5e-14 N=1.0 Rb=0.5 tt=10n BV=60)
+* AO3401A 30 V PFET: Vth -0.9, Rds 41m@-10V 47m@-4.5V, Ciss 645p
+.model AO3401A VDMOS pchan(Vto=-0.95 Kp=20 Rd=25m Rs=8m Rg=7 lambda=0.03 ksubthres=0.05 mtriode=1
++ Cgs=0.59n Cgdmin=50p Cgdmax=0.3n a=0.5 Cjo=0.1n M=0.4 Vj=0.75 Is=1e-12 N=1.0 Rb=20m BV=30)
+.model D1N4148 D(Is=2.52n Rs=0.568 N=1.752 Cjo=4p M=0.4 tt=20n BV=100)
+.model BAT54 D(Is=2e-7 Rs=2 N=1.05 EG=0.69 XTI=2 Cjo=10p M=0.4 tt=5n BV=30)
+* BAS40 40 V Schottky with a higher barrier: 0.38 V at 1 mA and 0.50 V at 10 mA are the data-sheet maxima. EG and XTI give the change with temperature. _LEAK has the lowest forward voltage and the highest leakage that a part may show.
+.model BAS40 D(Is=1.5e-9 Rs=8 N=1.02 EG=0.69 XTI=2 Cjo=4p M=0.4 tt=1n BV=40)
+.model BAS40_LEAK D(Is=2e-8 Rs=8 N=1.02 EG=0.69 XTI=2 Cjo=4p M=0.4 tt=1n BV=40)
+.model BAS40_HIGH D(Is=3e-10 Rs=12 N=1.02 EG=0.69 XTI=2 Cjo=5p M=0.4 tt=1n BV=40)
+* B5819W 40 V 1 A Schottky: typical 0.45 V at 1 A (0.60 V maximum), 110 pF. The _HOT model has the data-sheet limit leakage of 1 mA, which also gives the lowest forward voltage.
+.model B5819W D(Is=4e-6 Rs=0.12 N=1.05 Cjo=250p M=0.4 BV=40)
+.model B5819W_HOT D(Is=1e-3 Rs=0.12 N=1.05 Cjo=250p M=0.4 BV=40)
+* PMEG2010ER 20 V 1 A Schottky, fitted to the data-sheet forward voltages from 1 mA to 1 A at 25 C: typical, and _MAX with the maximum forward voltage. EG and XTI give the data-sheet change with temperature.
+.model PMEG2010ER D(Is=3.3e-5 Rs=0.05 N=1.02 EG=0.57 XTI=2 Cjo=200p M=0.4 BV=20)
+.model PMEG2010ER_MAX D(Is=1.05e-5 Rs=0.05 N=1.02 EG=0.57 XTI=2 Cjo=200p M=0.4 BV=20)
+* PESD12VS1UA TVS (C3008367): 12 V stand-off, 13.3 V minimum breakdown, 160 pF typical. The _MAX model leaks the data-sheet limit, 1 uA at 12 V.
+.model PESD12VS1UA D(Is=1e-13 N=1.1 Rs=0.5 Cjo=160p M=0.35 BV=14 Ibv=1m)
+.model PESD12VS1UA_MAX D(Is=1e-13 N=1.1 Rs=0.5 Cjo=160p M=0.35 BV=14 Ibv=1m Isr=0.41u Nr=2)
+.model SS34 D(Is=2e-6 Rs=30m N=1.05 Cjo=400p M=0.4 BV=40)
+* SMF12A TVS: 12 V stand-off, 13.3 V min breakdown, clamps 19.9 V at 10 A
+.model SMF12A D(Is=1e-12 N=1.1 Rs=0.45 Cjo=900p M=0.35 BV=14 Ibv=1m)
+
+* ideal-ish analogue switch closed when V(c)>thr
+.subckt SWI a b c params: ron=1 roff=1e12 thr=2.5
+S1 a b c 0 swm
+.model swm SW(Vt={thr} Vh=0.2 Ron={ron} Roff={roff})
+.ends
+
+* AiP3208 (one of four) open-drain comparator: 50 ns, Vos 1 mV typ, ~1 mV internal hysteresis, 20 ohm sink
+.subckt CMP3208 p n o gnd params: vos=0 hys=2m
+Rp p 0 1e12
+Rn n 0 1e12
+Cp p 0 2.9p
+Cn n 0 2.9p
+Bd d 0 V = 0.5+0.5*tanh((V(p)-V(n)-{vos}+{hys}*(V(q)-0.5))*2000)
+Rd d q 500
+Cq q 0 80p
+B1 o gnd I = V(o,gnd)*(1e-9+0.04*0.5*(1-tanh((V(q)-0.5)*12)))
+Co o gnd 5p
+.ends
+
+* one half of UCC27524 at 12 V, fast behavioural equivalent (0.8 ohm-ish output, 13 ns); TI model used in tb09
+.subckt GDRV in o vdd gnd en
+Rin in 0 400k
+Ren en vdd 200k
+Bo x gnd V = V(in) > 1.65 && V(en) > 1.7 ? V(vdd,gnd) : 0
+Ro1 x y 5
+Co1 y gnd 2n
+Eo z gnd y gnd 1
+Ro z o 1.5
+.ends
+
+* CD4053/HEF4053 channel at 12 V: 90 ohm on, break-before-make, 8 pF each side
+.subckt SPDT12 com no nc sel
+Bs s 0 V = V(sel) > 6 ? 5 : 0
+Bn sn 0 V = V(sel) > 6 ? 0 : 5
+Rs s sd 1k
+Cs sd 0 60p
+Rn sn snd 1k
+Cn snd 0 60p
+B1 com no I = V(com,no)*(1e-10+0.0111*0.5*(1+tanh((V(sd)-3.2)*5)))
+B2 com nc I = V(com,nc)*(1e-10+0.0111*0.5*(1+tanh((V(snd)-3.2)*5)))
+Cc com 0 8p
+Ca no 0 8p
+Cb nc 0 8p
+.ends
+
+* 74HC194 at 3.3 V as used here: DSR=0, DSL=1, D0..D3=0. Outputs are 0/3.3 V analogue nodes.
+* s0 (UP) shifts zeros in from q0, s1 (DOWN) shifts ones in from q3, both or MR# low loads zeros.
+.subckt HC194 s0 s1 clk mrn q0 q1 q2 q3
+Ab [s0 s1 clk mrn] [ds0 ds1 dck dmr] adcb
+.model adcb adc_bridge(in_low=1.4 in_high=1.8 rise_delay=5n fall_delay=5n)
+Ai dmr drst invm
+.model invm d_inverter(rise_delay=8n fall_delay=8n)
+Alo dlo pdn
+Ahi dhi pup
+.model pdn d_pulldown(load=1p)
+.model pup d_pullup(load=1p)
+A0 [ds0 ds1 dlo dq0 dq1] dn0 nxt
+A1 [ds0 ds1 dq0 dq1 dq2] dn1 nxt
+A2 [ds0 ds1 dq1 dq2 dq3] dn2 nxt
+A3 [ds0 ds1 dq2 dq3 dhi] dn3 nxt
+.model nxt d_lut(rise_delay=5n fall_delay=5n input_load=1p table_values="00000100100011000010011010101110")
+Af0 dn0 dck dlo drst dq0 dx0 ff
+Af1 dn1 dck dlo drst dq1 dx1 ff
+Af2 dn2 dck dlo drst dq2 dx2 ff
+Af3 dn3 dck dlo drst dq3 dx3 ff
+.model ff d_dff(clk_delay=12n set_delay=12n reset_delay=12n rise_delay=1n fall_delay=1n ic=0)
+Ad [dq0 dq1 dq2 dq3] [q0 q1 q2 q3] dacb
+.model dacb dac_bridge(out_low=0 out_high=3.3 out_undef=0 t_rise=6n t_fall=6n)
+.ends
+
+* Compact op-amp for long mixed-signal transients: GBW, slew, second pole, rail and current limits.
+* Checked against the TI macromodels in tb01; the TI models are used for AC, noise and settling work.
+.model DESD D(Is=1e-15 N=1.0 Rs=80 Cjo=0.5p)
+.subckt OPGEN p n vcc vee out params: gbw=10meg sr=20e6 aol=1e6 vos=0 p2=20meg ro=100 isc=60m
+De1 p vcc DESD
+De2 vee p DESD
+De3 n vcc DESD
+De4 vee n DESD
+Rip p 0 1e12
+Rin n 0 1e12
+Cd p n 1.6p
+Ccp p 0 4p
+Ccn n 0 4p
+B1 0 x I = {sr*100p}*tanh((V(p)-V(n)-{vos})*({6.2832*gbw*100p}/({sr}*1e-10)))
+Cc x 0 100p
+Rx x 0 {aol/(6.2832*gbw*100p)}
+Bh x 0 I = V(x) > V(vcc)-0.02 ? (V(x)-V(vcc)+0.02)*0.05 : V(x) < V(vee)+0.01 ? (V(x)-V(vee)-0.01)*0.05 : 0
+Ry x0 y 1k
+Ex x0 0 x 0 1
+Cy y 0 {1/(6.2832*p2*1k)}
+Bo 0 out I = {isc}*tanh((V(y)-V(out))/({ro*isc}))
+.ends
+.subckt OPA2192G p n vcc vee out
+X1 p n vcc vee out OPGEN gbw=10meg sr=20e6 aol=5e6 p2=25meg ro=60 isc=65m
+.ends
+.subckt OPA4991G p n vcc vee out
+X1 p n vcc vee out OPGEN gbw=4.5meg sr=21e6 aol=5e6 p2=15meg ro=500 isc=75m
+.ends
+.subckt TLV9061G p n vcc vee out
+X1 p n vcc vee out OPGEN gbw=10meg sr=6.5e6 aol=1e6 p2=25meg ro=100 isc=50m
+.ends

@@ -1,0 +1,54 @@
+testbench,check,result,limit,verdict
+sch4_tb17_restart,"Restart at 0.8 V 1 ms after 5 V, new load with 10 pF: highest output voltage",1.055 V,<= 1.15 V,PASS
+sch4_tb17_restart,"   output at the end, less the drop of 0.24 mA in range 2",0.7865 V,0.775 .. 0.81 V,PASS
+sch4_tb17_restart,"Restart at 0.8 V 10 ms after 5 V, new load with 10 pF: highest output voltage",0.7865 V,<= 0.88 V,PASS
+sch4_tb17_restart,"   output at the end, less the drop of 0.24 mA in range 2",0.7865 V,0.775 .. 0.81 V,PASS
+sch4_tb17_restart,"Restart at 0.8 V 1 ms after 5 V, new load with 1000 pF: highest output voltage",1.039 V,<= 1.15 V,PASS
+sch4_tb17_restart,"   output at the end, less the drop of 0.24 mA in range 2",0.7865 V,0.775 .. 0.81 V,PASS
+sch4_tb17_restart,"Restart at 0.8 V 10 ms after 5 V, new load with 1000 pF: highest output voltage",0.7865 V,<= 0.88 V,PASS
+sch4_tb17_restart,"   output at the end, less the drop of 0.24 mA in range 2",0.7865 V,0.775 .. 0.81 V,PASS
+sch4_tb17_restart,"Restart at 0.8 V 1 ms after 5 V, new load with 0.1 uF: highest output voltage",0.854 V,<= 0.88 V,PASS
+sch4_tb17_restart,"   output at the end, less the drop of 0.24 mA in range 2",0.7865 V,0.775 .. 0.81 V,PASS
+sch4_tb17_restart,"Restart at 0.8 V 10 ms after 5 V, new load with 0.1 uF: highest output voltage",0.7865 V,<= 0.88 V,PASS
+sch4_tb17_restart,"   output at the end, less the drop of 0.24 mA in range 2",0.7865 V,0.775 .. 0.81 V,PASS
+sch4_tb17_restart,"Restart at 0.8 V 1 ms after 5 V, new load with 1 uF: highest output voltage",0.8085 V,<= 0.88 V,PASS
+sch4_tb17_restart,"   output at the end, less the drop of 0.24 mA in range 2",0.7865 V,0.775 .. 0.81 V,PASS
+sch4_tb17_restart,"Restart at 0.8 V 10 ms after 5 V, new load with 1 uF: highest output voltage",0.7865 V,<= 0.88 V,PASS
+sch4_tb17_restart,"   output at the end, less the drop of 0.24 mA in range 2",0.7865 V,0.775 .. 0.81 V,PASS
+sch4_tb17_restart,"Restart at 0.8 V 1 ms after 5 V, new load with 10 uF: highest output voltage",0.7892 V,<= 0.88 V,PASS
+sch4_tb17_restart,"   output at the end, less the drop of 0.24 mA in range 2",0.7865 V,0.775 .. 0.81 V,PASS
+sch4_tb17_restart,"Restart at 0.8 V 10 ms after 5 V, new load with 10 uF: highest output voltage",0.7865 V,<= 0.88 V,PASS
+sch4_tb17_restart,"   output at the end, less the drop of 0.24 mA in range 2",0.7865 V,0.775 .. 0.81 V,PASS
+sch4_tb17_restart,"Restart at 0.8 V 1 ms after 5 V, new load with 470 uF: highest output voltage",0.8004 V,<= 0.88 V,PASS
+sch4_tb17_restart,"   output at the end, less the drop of 0.24 mA in range 2",0.8004 V,0.775 .. 0.81 V,PASS
+sch4_tb17_restart,"Restart at 0.8 V 10 ms after 5 V, new load with 470 uF: highest output voltage",0.8004 V,<= 0.88 V,PASS
+sch4_tb17_restart,"   output at the end, less the drop of 0.24 mA in range 2",0.8004 V,0.775 .. 0.81 V,PASS
+sch4_tb17_restart,"Source at 5 V, 10 ms off, then ammeter from 0.8 V: highest output voltage",0.782 V,<= 0.846 V,PASS
+sch4_tb17_restart,   VIN terminal rises to,0.8 V,<= 0.83 V,PASS
+sch4_tb17_restart,   peak current from the external supply,0.008305 A,<= 1.5 A,PASS
+sch4_tb17_restart,   output at the end,0.782 V,0.776 .. 0.808 V,PASS
+sch4_tb17_restart,"Source at 5 V, 25 ms off, then ammeter from 0.8 V: highest output voltage",0.782 V,<= 0.846 V,PASS
+sch4_tb17_restart,   VIN terminal rises to,0.8 V,<= 0.83 V,PASS
+sch4_tb17_restart,   peak current from the external supply,0.007816 A,<= 1.5 A,PASS
+sch4_tb17_restart,   output at the end,0.782 V,0.776 .. 0.808 V,PASS
+sch4_tb17_restart,"Source at 5 V, 10 ms off, then ammeter from 3.3 V: highest output voltage",3.294 V,<= 3.396 V,PASS
+sch4_tb17_restart,   VIN terminal rises to,3.3 V,<= 3.33 V,PASS
+sch4_tb17_restart,   peak current from the external supply,0.01776 A,<= 1.5 A,PASS
+sch4_tb17_restart,   output at the end,3.294 V,3.201 .. 3.333 V,PASS
+sch4_tb17_restart,"Source at 5 V, 10 ms off, then ammeter from 5.0 V: highest output voltage",4.99 V,<= 5.13 V,PASS
+sch4_tb17_restart,   VIN terminal rises to,5 V,<= 5.03 V,PASS
+sch4_tb17_restart,   peak current from the external supply,0.02179 A,<= 1.5 A,PASS
+sch4_tb17_restart,   output at the end,4.99 V,4.85 .. 5.05 V,PASS
+sch4_tb17_restart,"+5VA falls, +12VA stays, 0 C: PANIC reference pin of U208 above +5VA",255.9 mV,<= 500 mV,PASS
+sch4_tb17_restart,   PANIC input pin of U208 above +5VA,256.6 mV,<= 500 mV,PASS
+sch4_tb17_restart,"+5VA falls as the channel is switched off, 0 C: PANIC reference pin of U208 above +5VA",196.4 mV,<= 500 mV,PASS
+sch4_tb17_restart,   PANIC input pin of U208 above +5VA,206.8 mV,<= 500 mV,PASS
+sch4_tb17_restart,"Channel switched off at +5VA = 4.9 V, 0 C: PANIC reference pin of U208 above +5VA",-2083 mV,<= 500 mV,PASS
+sch4_tb17_restart,   PANIC input pin of U208 above +5VA,-1989 mV,<= 500 mV,PASS
+sch4_tb17_restart,"+5VA falls, +12VA stays, 27 C: PANIC reference pin of U208 above +5VA",208.6 mV,<= 500 mV,PASS
+sch4_tb17_restart,   PANIC input pin of U208 above +5VA,209.3 mV,<= 500 mV,PASS
+sch4_tb17_restart,"Reverse pulses of 0.5 to 3 us and load steps of 5 us at 1 A, 56 cases over the sample period: pulses on PANIC_N or REV_N",80 ,>= 1 ,PASS
+sch4_tb17_restart,   shortest pulse (tb19 tests the stretcher with 75 ns),98.54 ns,>= 75 ns,PASS
+sch4_tb17_restart,   events that no sample reports,0 ,<= 0 ,PASS
+sch4_tb17_restart,   accepted readings (flag and range tags) against the current in the last 3 us before their CNV edge: largest error,1.669 %,<= 2 %,PASS
+sch4_tb17_restart,"   samples rejected per event, at most",12 ,<= 18 ,PASS

@@ -1,0 +1,61 @@
+testbench,check,result,limit,verdict
+sch4_tb07_current_limit,Source 3.3 V into 1.5 ohm: average current once limiting,1.336 A,1.2 .. 1.6 A,PASS
+sch4_tb07_current_limit,   mean power in the pass transistors during the first 3 ms (100 ms single-pulse rating is 11 W),0.9707 W,<= 11 W,PASS
+sch4_tb07_current_limit,   energy in the 50 mohm shunt over 3 ms,0.3063 mJ,<= 60 mJ,PASS
+sch4_tb07_current_limit,   highest current before the limiter acts,3.382 A,<= 60 A,PASS
+sch4_tb07_current_limit,   total time above 5 A during the first 0.1 ms,0 us,<= 100 us,PASS
+sch4_tb07_current_limit,   first report in the data frame (event flag or fault line) after,0.9614 us,<= 1500 us,PASS
+sch4_tb07_current_limit,   time after the fault clears until the regulated node stays within 95 to 106 % of setpoint,0.0429 ms,<= 5 ms,PASS
+sch4_tb07_current_limit,   highest output after the fault clears,99.38 % of setpoint,<= 115 % of setpoint,PASS
+sch4_tb07_current_limit,   regulated node 8 ms after the fault clears,100 % of setpoint,98 .. 102 % of setpoint,PASS
+sch4_tb07_current_limit,   burden voltage between it and the output then,20.54 mV,-2 .. 70 mV,PASS
+sch4_tb07_current_limit,Source 3.3 V into 0.05 ohm: average current once limiting,0.2076 A,0 .. 1.6 A,PASS
+sch4_tb07_current_limit,   mean power in the pass transistors during the first 3 ms (100 ms single-pulse rating is 11 W),0.1002 W,<= 11 W,PASS
+sch4_tb07_current_limit,   energy in the 50 mohm shunt over 3 ms,0.266 mJ,<= 60 mJ,PASS
+sch4_tb07_current_limit,   highest current before the limiter acts,25.39 A,<= 60 A,PASS
+sch4_tb07_current_limit,   total time above 5 A during the first 0.1 ms,17.05 us,<= 100 us,PASS
+sch4_tb07_current_limit,   first report in the data frame (event flag or fault line) after,0.1637 us,<= 1500 us,PASS
+sch4_tb07_current_limit,   time after the fault clears until the regulated node stays within 95 to 106 % of setpoint,3.062 ms,<= 5 ms,PASS
+sch4_tb07_current_limit,   highest output after the fault clears,99.34 % of setpoint,<= 115 % of setpoint,PASS
+sch4_tb07_current_limit,   regulated node 8 ms after the fault clears,99.96 % of setpoint,98 .. 102 % of setpoint,PASS
+sch4_tb07_current_limit,   burden voltage between it and the output then,20.61 mV,-2 .. 70 mV,PASS
+sch4_tb07_current_limit,Source 5.0 V into 0.05 ohm: average current once limiting,0.2734 A,0 .. 1.6 A,PASS
+sch4_tb07_current_limit,   mean power in the pass transistors during the first 3 ms (100 ms single-pulse rating is 11 W),0.105 W,<= 11 W,PASS
+sch4_tb07_current_limit,   energy in the 50 mohm shunt over 3 ms,0.4522 mJ,<= 60 mJ,PASS
+sch4_tb07_current_limit,   highest current before the limiter acts,37.88 A,<= 60 A,PASS
+sch4_tb07_current_limit,   total time above 5 A during the first 0.1 ms,19.71 us,<= 100 us,PASS
+sch4_tb07_current_limit,   first report in the data frame (event flag or fault line) after,0.1497 us,<= 1500 us,PASS
+sch4_tb07_current_limit,   time after the fault clears until the regulated node stays within 95 to 106 % of setpoint,2.948 ms,<= 5 ms,PASS
+sch4_tb07_current_limit,   highest output after the fault clears,99.34 % of setpoint,<= 115 % of setpoint,PASS
+sch4_tb07_current_limit,   regulated node 8 ms after the fault clears,99.97 % of setpoint,98 .. 102 % of setpoint,PASS
+sch4_tb07_current_limit,   burden voltage between it and the output then,31.23 mV,-2 .. 70 mV,PASS
+sch4_tb07_current_limit,Ammeter 5.0 V into 2.0 ohm: average current once limiting,1.333 A,1.2 .. 1.6 A,PASS
+sch4_tb07_current_limit,   mean power in the pass transistors during the first 3 ms (100 ms single-pulse rating is 11 W),2.499 W,<= 11 W,PASS
+sch4_tb07_current_limit,   energy in the 50 mohm shunt over 3 ms,0.3205 mJ,<= 60 mJ,PASS
+sch4_tb07_current_limit,   highest current before the limiter acts,3.369 A,<= 60 A,PASS
+sch4_tb07_current_limit,   total time above 5 A during the first 0.1 ms,0 us,<= 100 us,PASS
+sch4_tb07_current_limit,   first report in the data frame (event flag or fault line) after,0.7888 us,<= 1500 us,PASS
+sch4_tb07_current_limit,   time after the fault clears until the regulated node stays within 95 to 106 % of setpoint,0.0385 ms,<= 5 ms,PASS
+sch4_tb07_current_limit,   highest output after the fault clears,99.91 % of setpoint,<= 115 % of setpoint,PASS
+sch4_tb07_current_limit,   regulated node 8 ms after the fault clears,99.99 % of setpoint,98 .. 102 % of setpoint,PASS
+sch4_tb07_current_limit,   burden voltage between it and the output then,31.13 mV,-2 .. 70 mV,PASS
+sch4_tb07_current_limit,Ammeter 5.0 V into 0.05 ohm: average current once limiting,0.7106 A,0 .. 1.6 A,PASS
+sch4_tb07_current_limit,   mean power in the pass transistors during the first 3 ms (100 ms single-pulse rating is 11 W),3.319 W,<= 11 W,PASS
+sch4_tb07_current_limit,   energy in the 50 mohm shunt over 3 ms,2.441 mJ,<= 60 mJ,PASS
+sch4_tb07_current_limit,   highest current before the limiter acts,32.75 A,<= 60 A,PASS
+sch4_tb07_current_limit,   total time above 5 A during the first 0.1 ms,45.63 us,<= 100 us,PASS
+sch4_tb07_current_limit,   first report in the data frame (event flag or fault line) after,0.1488 us,<= 1500 us,PASS
+sch4_tb07_current_limit,   time after the fault clears until the regulated node stays within 95 to 106 % of setpoint,0.1479 ms,<= 5 ms,PASS
+sch4_tb07_current_limit,   highest output after the fault clears,99.92 % of setpoint,<= 115 % of setpoint,PASS
+sch4_tb07_current_limit,   regulated node 8 ms after the fault clears,99.99 % of setpoint,98 .. 102 % of setpoint,PASS
+sch4_tb07_current_limit,   burden voltage between it and the output then,31.13 mV,-2 .. 70 mV,PASS
+sch4_tb07_current_limit,Source 0.8 V into 0.35 ohm: average current once limiting,1.34 A,1.2 .. 1.6 A,PASS
+sch4_tb07_current_limit,   mean power in the pass transistors during the first 3 ms (100 ms single-pulse rating is 11 W),0.9512 W,<= 11 W,PASS
+sch4_tb07_current_limit,   energy in the 50 mohm shunt over 3 ms,0.2962 mJ,<= 60 mJ,PASS
+sch4_tb07_current_limit,   highest current before the limiter acts,3.409 A,<= 60 A,PASS
+sch4_tb07_current_limit,   total time above 5 A during the first 0.1 ms,0 us,<= 100 us,PASS
+sch4_tb07_current_limit,   first report in the data frame (event flag or fault line) after,1.169 us,<= 1500 us,PASS
+sch4_tb07_current_limit,   time after the fault clears until the regulated node stays within 95 to 106 % of setpoint,0.01239 ms,<= 5 ms,PASS
+sch4_tb07_current_limit,   highest output after the fault clears,101.2 % of setpoint,<= 115 % of setpoint,PASS
+sch4_tb07_current_limit,   regulated node 8 ms after the fault clears,100 % of setpoint,98 .. 102 % of setpoint,PASS
+sch4_tb07_current_limit,   burden voltage between it and the output then,4.979 mV,-2 .. 70 mV,PASS

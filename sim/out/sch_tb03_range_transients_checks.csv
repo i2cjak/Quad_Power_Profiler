@@ -1,0 +1,33 @@
+testbench,check,result,limit,verdict
+sch_tb03_range_transients,"Source 1 uA to 1 mA, 1 uF load capacitor: output dip",61.78 mV,<= 450 mV,PASS
+sch_tb03_range_transients,   time until the reading stays within 5 % of the true output current,99.66 us,<= 200 us,PASS
+sch_tb03_range_transients,"Source 1 uA to 1 mA, 10 uF load capacitor: output dip",60.44 mV,<= 450 mV,PASS
+sch_tb03_range_transients,   the load capacitor carries the step first; range change after,625.2 us,<= 1000 us,PASS
+sch_tb03_range_transients,   reading error on that ramp against the shunt current,0.9188 uA,<= 2 uA,PASS
+sch_tb03_range_transients,   part of the load current that comes from the 22 nF inside the instrument during the ramp,2.124 uA,<= 5 uA,PASS
+sch_tb03_range_transients,   time from the range change until the reading stays within 5 % of the true output current,11.9 us,<= 200 us,PASS
+sch_tb03_range_transients,"Source 10 uA to 10 mA, 1 uF load capacitor: output dip",138.4 mV,<= 450 mV,PASS
+sch_tb03_range_transients,   time until the reading stays within 5 % of the true output current,30.79 us,<= 200 us,PASS
+sch_tb03_range_transients,"Source 10 uA to 10 mA, 10 uF load capacitor: output dip",59.37 mV,<= 450 mV,PASS
+sch_tb03_range_transients,   time until the reading stays within 5 % of the true output current,95.79 us,<= 200 us,PASS
+sch_tb03_range_transients,"Source 100 uA to 100 mA, 1 uF load capacitor: output dip",207 mV,<= 450 mV,PASS
+sch_tb03_range_transients,   time until the reading stays within 5 % of the true output current,12.72 us,<= 200 us,PASS
+sch_tb03_range_transients,"Source 100 uA to 100 mA, 10 uF load capacitor: output dip",138.8 mV,<= 450 mV,PASS
+sch_tb03_range_transients,   time until the reading stays within 5 % of the true output current,33.5 us,<= 200 us,PASS
+sch_tb03_range_transients,"Source 1 uA to 100 mA, 1 uF load capacitor: output dip",212.6 mV,<= 450 mV,PASS
+sch_tb03_range_transients,   time until the reading stays within 5 % of the true output current,12.72 us,<= 200 us,PASS
+sch_tb03_range_transients,"Source 1 uA to 100 mA, 10 uF load capacitor: output dip",187.3 mV,<= 450 mV,PASS
+sch_tb03_range_transients,   time until the reading stays within 5 % of the true output current,38.5 us,<= 200 us,PASS
+sch_tb03_range_transients,"Source 1 uA to 1000 mA, 1 uF load capacitor: output dip",383.9 mV,<= 450 mV,PASS
+sch_tb03_range_transients,   time until the reading stays within 5 % of the true output current,1.789 us,<= 200 us,PASS
+sch_tb03_range_transients,"Source 1 uA to 1000 mA, 10 uF load capacitor: output dip",214.2 mV,<= 450 mV,PASS
+sch_tb03_range_transients,   time until the reading stays within 5 % of the true output current,12.78 us,<= 200 us,PASS
+sch_tb03_range_transients,"Source 10000 uA to 1000 mA, 1 uF load capacitor: output dip",302.1 mV,<= 450 mV,PASS
+sch_tb03_range_transients,   time until the reading stays within 5 % of the true output current,1.698 us,<= 200 us,PASS
+sch_tb03_range_transients,"Source 10000 uA to 1000 mA, 10 uF load capacitor: output dip",240.6 mV,<= 450 mV,PASS
+sch_tb03_range_transients,   time until the reading stays within 5 % of the true output current,12.9 us,<= 200 us,PASS
+sch_tb03_range_transients,"Ammeter 1 uA to 1000 mA, 10 uF load capacitor: output dip",214.7 mV,<= 450 mV,PASS
+sch_tb03_range_transients,   time until the reading stays within 5 % of the true output current,9.696 us,<= 200 us,PASS
+sch_tb03_range_transients,"Charge of a 3 uA / 8 mA / 180 mA profile, 100 ksps reading vs true",1.145 %,-3 .. 3 %,PASS
+sch_tb03_range_transients,"Range tags, 13 steps x 40 positions of CNV: accepted readings outside the span of the shunt current in the 12 us before their CNV edge, by more than 5 %",0 % of the current,<= 5 % of the current,PASS
+sch_tb03_range_transients,"   samples rejected per step, at most",9 ,<= 18 ,PASS

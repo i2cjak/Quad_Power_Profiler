@@ -1,0 +1,22 @@
+# KiCad
+*.lck
+*.bak
+*-bak
+*-backups/
+_autosave-*
+fp-info-cache
+*.kicad_prl
+.history/
+
+# Python
+__pycache__/
+*.pyc
+
+# Written by every run of the simulations. The logs of whole tests are in the repository, the logs of single runs are not
+sim/netlists/
+sim/out/*.log
+sim/out/*.raw
+sim/out/*.ic
+
+# Texas Instruments' models, see sim/models/vendor/README.md
+sim/models/vendor/*.lib

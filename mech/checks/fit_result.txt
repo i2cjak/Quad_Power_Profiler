@@ -1,0 +1,21 @@
+shards complete: 16 of 16
+1158 board bodies, 35 hardware bodies
+shell: 0 board bodies overlap, 0 only touch (gap pads on their parts), smallest clearance 0.3 mm (body box [89.7, 101.7, -2.58, 21.42, 1.6, 14.6])
+base: 0 board bodies overlap, 0 only touch (gap pads on their parts), smallest clearance 99 mm (body box [216.35, 217.95, 100.1, 100.9, 1.6, 2.05])
+hardware: 0 board bodies overlap, 34 only touch (gap pads on their parts), smallest clearance 0.0 mm (body box [180.81, 183.79, 94.1, 97.1, 1.6, 2.2])
+hardware in shell: 0 overlap []
+hardware in base: 0 overlap []
+plug gauge, USB-C overmold at x 119: overlap 0.0 mm3, clearance 0.284 mm; opening 0.1 mm too small and 0.1 mm off its place: overlap 0.0 mm3, clearance 0.114 mm
+plug gauge, USB-C overmold at x 172: overlap 0.0 mm3, clearance 0.284 mm; opening 0.1 mm too small and 0.1 mm off its place: overlap 0.0 mm3, clearance 0.114 mm
+plug gauge, 2 x 6 cable socket at x 53.52: overlap 0.0 mm3, clearance 0.307 mm; opening 0.1 mm too small and 0.1 mm off its place: overlap 0.0 mm3, clearance 0.137 mm
+plug gauge, 2 x 6 cable socket at x 110.72: overlap 0.0 mm3, clearance 0.307 mm; opening 0.1 mm too small and 0.1 mm off its place: overlap 0.0 mm3, clearance 0.137 mm
+plug gauge, 2 x 6 cable socket at x 167.92: overlap 0.0 mm3, clearance 0.307 mm; opening 0.1 mm too small and 0.1 mm off its place: overlap 0.0 mm3, clearance 0.137 mm
+plug gauge, 2 x 6 cable socket at x 225.12: overlap 0.0 mm3, clearance 0.307 mm; opening 0.1 mm too small and 0.1 mm off its place: overlap 0.0 mm3, clearance 0.137 mm
+1175 bodies 1307 pairs
+seated free: True
+clearance 0.1 path out: True states 167687 max tilt reached 9.0 lowest dz -33.0
+tilt, dy, dz: [(0.0, -0.0, 0.0), (1.25, -0.0, -0.25), (5.0, 1.5, -0.25), (5.0, 2.0, -0.5), (5.0, 2.0, -0.6), (5.0, 2.3, -0.75), (5.0, 2.3, -3.0), (5.0, 2.3, -33.0)]
+1175 bodies 1307 pairs
+seated free: True
+clearance 0.2 path out: True states 159350 max tilt reached 9.0 lowest dz -33.0
+tilt, dy, dz: [(0.0, -0.0, 0.0), (1.0, -0.0, 0.0), (1.5, -0.0, -0.1), (5.25, 1.5, -0.1), (5.25, 2.1, -0.4), (5.25, 2.1, -0.5), (5.25, 2.4, -0.65), (5.25, 2.4, -3.0), (5.25, 2.4, -33.0)]

@@ -1,0 +1,19 @@
+{
+  "kind": "cnc",
+  "name": "Enclosure shell",
+  "source": "enclosure_shell.step",
+  "qty": 1,
+  "options": { "material": "aluminum_6061", "finish": "bead_blast_anodize", "tolerance": "0.1" },
+  "features": { "volume_cm3": 174.316, "area_cm2": 1104.6, "size_x_mm": 248.0, "size_y_mm": 142.5, "size_z_mm": 25.2 },
+  "notes": [
+    "Aluminium 6061-T6, milled from solid. Break sharp edges 0.2 mm max.",
+    "Inside corner radii: cavity 4 mm, pockets 3 mm, two USB openings 2.0 mm (cutter up to 4 mm), four header windows 1.6 mm (cutter up to 3 mm).",
+    "Finish: bead blast (glass, about 120 grit), then type II anodize, dark charcoal. Dimensions apply after finishing.",
+    "Seven M3x0.5-6H blind tapped holes in the bosses: drill 9 mm deep, thread 7 mm deep, from the boss seat at the underside.",
+    "Mask from anodize: the three rear boss seats (diameter 7.5 mm, at x 4, 72.5 and 234 mm, y 131 mm) and all seven threads. The rear seats are the chassis ground contact.",
+    "Eleven light pipe holes: diameter 2.92 +0.07/-0.05 mm through, with a counterbore diameter 3.6 +0.1/0 mm, 0.8 +0.05/0 mm deep from the top.",
+    "Boss seats coplanar within 0.1 mm. Position of holes and openings within 0.1 mm of the model.",
+    "Four header windows, 16.8 x 6.4 mm: after finishing, a square-edged block of 15.24 x 5.08 mm must pass each one with its centre at z 4.14 and x 53.52, 110.72, 167.92 and 225.12, measured from the boss seats and threads.",
+    "Laser engraving after anodize, natural silver: enclosure_legend_top.dxf, enclosure_legend_front.dxf, enclosure_legend_rear.dxf. All in model coordinates, mm (front: x and z; rear, seen from behind: -x and z)."
+  ]
+}

@@ -1,0 +1,60 @@
+    nominal_75_panicn: 40 events, lost 0, one sample late 0, samples surely high at least 4, not surely low at most 5, high for 47.8 us, line pulled down to 0.26 V or less
+    nominal_75_revn: 40 events, lost 0, one sample late 0, samples surely high at least 4, not surely low at most 5, high for 46.6 us, line pulled down to 0.30 V or less
+    nominal_200_panicn: 40 events, lost 0, one sample late 0, samples surely high at least 4, not surely low at most 5, high for 49.2 us, line pulled down to 0.21 V or less
+    nominal_200_revn: 40 events, lost 0, one sample late 0, samples surely high at least 4, not surely low at most 5, high for 48.3 us, line pulled down to 0.24 V or less
+    nominal_5000_panicn: 40 events, lost 0, one sample late 0, samples surely high at least 5, not surely low at most 6, high for 55.2 us, line pulled down to 0.16 V or less
+    nominal_5000_revn: 40 events, lost 0, one sample late 0, samples surely high at least 5, not surely low at most 6, high for 54.4 us, line pulled down to 0.19 V or less
+    short_75_panicn: 40 events, lost 0, one sample late 0, samples surely high at least 1, not surely low at most 2, high for 13.5 us, line pulled down to 0.25 V or less
+    short_75_revn: 40 events, lost 0, one sample late 0, samples surely high at least 1, not surely low at most 2, high for 12.4 us, line pulled down to 0.32 V or less
+    short_200_panicn: 40 events, lost 0, one sample late 0, samples surely high at least 1, not surely low at most 2, high for 14.7 us, line pulled down to 0.18 V or less
+    short_200_revn: 40 events, lost 0, one sample late 0, samples surely high at least 1, not surely low at most 2, high for 13.9 us, line pulled down to 0.24 V or less
+    short_5000_panicn: 40 events, lost 0, one sample late 0, samples surely high at least 2, not surely low at most 2, high for 20.2 us, line pulled down to 0.14 V or less
+    short_5000_revn: 40 events, lost 0, one sample late 0, samples surely high at least 1, not surely low at most 2, high for 19.4 us, line pulled down to 0.19 V or less
+    weak_75_panicn: 40 events, lost 0, one sample late 0, samples surely high at least 1, not surely low at most 2, high for 13.5 us, line pulled down to 0.33 V or less
+    weak_75_revn: 40 events, lost 0, one sample late 0, samples surely high at least 1, not surely low at most 2, high for 11.5 us, line pulled down to 0.45 V or less
+    weak_200_panicn: 40 events, lost 0, one sample late 0, samples surely high at least 1, not surely low at most 2, high for 15.5 us, line pulled down to 0.23 V or less
+    weak_200_revn: 40 events, lost 0, one sample late 0, samples surely high at least 1, not surely low at most 2, high for 14.3 us, line pulled down to 0.30 V or less
+    weak_5000_panicn: 40 events, lost 0, one sample late 0, samples surely high at least 2, not surely low at most 3, high for 21.3 us, line pulled down to 0.17 V or less
+    weak_5000_revn: 40 events, lost 0, one sample late 0, samples surely high at least 2, not surely low at most 2, high for 20.1 us, line pulled down to 0.24 V or less
+    weak_cold_75_panicn: 40 events, lost 0, one sample late 0, samples surely high at least 2, not surely low at most 3, high for 22.4 us, line pulled down to 0.43 V or less
+    weak_cold_75_revn: 40 events, lost 0, one sample late 0, samples surely high at least 1, not surely low at most 2, high for 18.9 us, line pulled down to 0.54 V or less
+    weak_cold_200_panicn: 40 events, lost 0, one sample late 0, samples surely high at least 2, not surely low at most 3, high for 25.5 us, line pulled down to 0.34 V or less
+    weak_cold_200_revn: 40 events, lost 0, one sample late 0, samples surely high at least 2, not surely low at most 3, high for 23.4 us, line pulled down to 0.41 V or less
+    weak_cold_5000_panicn: 40 events, lost 0, one sample late 0, samples surely high at least 3, not surely low at most 4, high for 31.9 us, line pulled down to 0.28 V or less
+    weak_cold_5000_revn: 40 events, lost 0, one sample late 0, samples surely high at least 2, not surely low at most 3, high for 29.9 us, line pulled down to 0.35 V or less
+    weak_27_75_panicn: 40 events, lost 0, one sample late 0, samples surely high at least 2, not surely low at most 3, high for 21.2 us, line pulled down to 0.39 V or less
+    weak_27_75_revn: 40 events, lost 0, one sample late 0, samples surely high at least 1, not surely low at most 2, high for 18.0 us, line pulled down to 0.50 V or less
+    weak_27_200_panicn: 40 events, lost 0, one sample late 0, samples surely high at least 2, not surely low at most 3, high for 24.2 us, line pulled down to 0.29 V or less
+    weak_27_200_revn: 40 events, lost 0, one sample late 0, samples surely high at least 2, not surely low at most 3, high for 22.2 us, line pulled down to 0.36 V or less
+    weak_27_5000_panicn: 40 events, lost 0, one sample late 0, samples surely high at least 3, not surely low at most 4, high for 30.5 us, line pulled down to 0.23 V or less
+    weak_27_5000_revn: 40 events, lost 0, one sample late 0, samples surely high at least 2, not surely low at most 3, high for 28.7 us, line pulled down to 0.30 V or less
+    long_75_panicn: 40 events, lost 0, one sample late 0, samples surely high at least 4, not surely low at most 5, high for 46.3 us, line pulled down to 0.19 V or less
+    long_75_revn: 40 events, lost 0, one sample late 0, samples surely high at least 4, not surely low at most 5, high for 45.7 us, line pulled down to 0.22 V or less
+    long_200_panicn: 40 events, lost 0, one sample late 0, samples surely high at least 4, not surely low at most 5, high for 47.4 us, line pulled down to 0.14 V or less
+    long_200_revn: 40 events, lost 0, one sample late 0, samples surely high at least 4, not surely low at most 5, high for 46.9 us, line pulled down to 0.16 V or less
+    long_5000_panicn: 40 events, lost 0, one sample late 0, samples surely high at least 5, not surely low at most 6, high for 53.0 us, line pulled down to 0.09 V or less
+    long_5000_revn: 40 events, lost 0, one sample late 0, samples surely high at least 5, not surely low at most 6, high for 52.5 us, line pulled down to 0.12 V or less
+    long_cold_75_panicn: 40 events, lost 0, one sample late 0, samples surely high at least 10, not surely low at most 11, high for 106.3 us, line pulled down to 0.29 V or less
+    long_cold_75_revn: 40 events, lost 0, one sample late 0, samples surely high at least 10, not surely low at most 11, high for 105.1 us, line pulled down to 0.32 V or less
+    long_cold_200_panicn: 40 events, lost 0, one sample late 0, samples surely high at least 10, not surely low at most 11, high for 107.8 us, line pulled down to 0.25 V or less
+    long_cold_200_revn: 40 events, lost 0, one sample late 0, samples surely high at least 10, not surely low at most 11, high for 106.9 us, line pulled down to 0.28 V or less
+    long_cold_5000_panicn: 40 events, lost 0, one sample late 0, samples surely high at least 11, not surely low at most 12, high for 114.0 us, line pulled down to 0.20 V or less
+    long_cold_5000_revn: 40 events, lost 0, one sample late 0, samples surely high at least 11, not surely low at most 12, high for 113.1 us, line pulled down to 0.23 V or less
+    weak_cold_pair12_panicn: 40 events, lost 0, one sample late 0, samples surely high at least 2, not surely low at most 3, high for 36.0 us, line pulled down to 0.43 V or less
+    weak_cold_pair12_revn: 40 events, lost 0, one sample late 0, samples surely high at least 2, not surely low at most 3, high for 33.3 us, line pulled down to 0.54 V or less
+    weak_cold_pair25_panicn: 40 events, lost 0, one sample late 0, samples surely high at least 2, not surely low at most 3, high for 46.1 us, line pulled down to 0.43 V or less
+    weak_cold_pair25_revn: 40 events, lost 0, one sample late 0, samples surely high at least 2, not surely low at most 3, high for 39.7 us, line pulled down to 0.54 V or less
+    short_pair12_panicn: 40 events, lost 0, one sample late 0, samples surely high at least 1, not surely low at most 2, high for 25.8 us, line pulled down to 0.25 V or less
+    short_pair12_revn: 40 events, lost 0, one sample late 0, samples surely high at least 1, not surely low at most 2, high for 24.8 us, line pulled down to 0.32 V or less
+    short_pair25_panicn: 40 events, lost 0, one sample late 0, samples surely high at least 1, not surely low at most 2, high for 27.2 us, line pulled down to 0.25 V or less
+    short_pair25_revn: 40 events, lost 0, one sample late 0, samples surely high at least 1, not surely low at most 2, high for 25.1 us, line pulled down to 0.32 V or less
+    long_pair12_panicn: 40 events, lost 0, one sample late 0, samples surely high at least 4, not surely low at most 5, high for 58.5 us, line pulled down to 0.19 V or less
+    long_pair12_revn: 40 events, lost 0, one sample late 0, samples surely high at least 4, not surely low at most 5, high for 58.0 us, line pulled down to 0.22 V or less
+    long_pair25_panicn: 40 events, lost 0, one sample late 0, samples surely high at least 4, not surely low at most 5, high for 71.5 us, line pulled down to 0.19 V or less
+    long_pair25_revn: 40 events, lost 0, one sample late 0, samples surely high at least 4, not surely low at most 5, high for 70.9 us, line pulled down to 0.22 V or less
+PASS  Events of 75 ns, 200 ns and 5 us at 40 places between two samples, both comparators with their real loads, seven corners from 0 to 60 C, 1680 in all: lost: 0   (limit <= 0 )
+PASS     lowest voltage a 75 ns event reaches at the gate, slowest corner (falling threshold 0.61 V at least): 0.5402 V  (limit <= 0.58 V)
+PASS     shortest time EVT is surely high (one sample period is 10 us): 11.51 us  (limit >= 11 us)
+PASS     events first seen more than one sample late: 0   (limit <= 0 )
+PASS     a second 75 ns event 12 or 25 us after the first, 480 pairs: second one lost: 0   (limit <= 0 )
+PASS     samples after a 75 or 200 ns event until the flag is surely gone again, most: 11   (limit <= 11 )

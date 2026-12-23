@@ -1,0 +1,12 @@
+testbench,check,result,limit,verdict
+sch_tb01_afe_ti,"Gain, shunt voltage to ADC",50.67 V/V,50.2 .. 51.2 V/V,PASS
+sch_tb01_afe_ti,"-3 dB bandwidth, TI models",91.87 kHz,60 .. 200 kHz,PASS
+sch_tb01_afe_ti,Compact/TI bandwidth ratio,0.9962 ,0.8 .. 1.25 ,PASS
+sch_tb01_afe_ti,Noise per sample at the shunt (full bandwidth),4.167 uV rms,<= 12 uV rms,PASS
+sch_tb01_afe_ti,"Noise per sample, lowest range (1 kohm)",4.167 nA rms,<= 100 nA rms,PASS
+sch_tb01_afe_ti,"Noise after 10 ms averaging, lowest range",0.3229 nA rms,<= 10 nA rms,PASS
+sch_tb01_afe_ti,ADC step on the lowest range,1.233 nA,<= 100 nA,PASS
+sch_tb01_afe_ti,Gain spread across 0.8-5.0 V output,0.01033 %,<= 0.5 %,PASS
+sch_tb01_afe_ti,ADC input maximum in overload,4.849 V,<= 5.05 V,PASS
+sch_tb01_afe_ti,ADC input minimum in overload,1.583 V,>= -0.05 V,PASS
+sch_tb01_afe_ti,Recovery from 0.75 V overload to 0.1 %,18.86 us,<= 20 us,PASS

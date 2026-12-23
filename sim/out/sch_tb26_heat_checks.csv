@@ -1,0 +1,30 @@
+testbench,check,result,limit,verdict
+sch_tb26_heat,"Check of the method: AON7544 on the test board of its maker, 60 K/W typical, 75 K/W at most",60.91 K/W,50 .. 75 K/W,PASS
+sch_tb26_heat,"The same, both battery banks at the limit of rule 12: heat that leaves the case against heat made",100 %,99.9 .. 100.1 %,PASS
+sch_tb26_heat,"Four channels, source, 5 V, 1 A, 40 C room: hottest point of the case",53.35 C,<= 70 C,PASS
+sch_tb26_heat,"   hottest transistor (Q401, 150 C allowed)",83.33 C,<= 150 C,PASS
+sch_tb26_heat,"   hottest converter (U403, 125 C allowed)",105.9 C,<= 125 C,PASS
+sch_tb26_heat,   12 V regulator (125 C allowed),85.03 C,<= 125 C,PASS
+sch_tb26_heat,   MCU (105 C allowed),74.25 C,<= 105 C,PASS
+sch_tb26_heat,   capacitors at VIN (105 C allowed),55.8 C,<= 105 C,PASS
+sch_tb26_heat,"The same, both battery banks at the limit of rule 12, 40 C room: hottest point of the case",63.52 C,<= 70 C,PASS
+sch_tb26_heat,"   hottest transistor (Q401, 150 C allowed)",89.3 C,<= 150 C,PASS
+sch_tb26_heat,"   hottest converter (U403, 125 C allowed)",111.4 C,<= 125 C,PASS
+sch_tb26_heat,"   hottest battery resistor, film (R608, 155 C allowed)",86.23 C,<= 155 C,PASS
+sch_tb26_heat,   12 V regulator (125 C allowed),90.23 C,<= 125 C,PASS
+sch_tb26_heat,   MCU (105 C allowed),79.56 C,<= 105 C,PASS
+sch_tb26_heat,   capacitors at VIN (105 C allowed),65.77 C,<= 105 C,PASS
+sch_tb26_heat,"Hottest case with cells of 0.5 mm instead of 1 mm: largest change of a temperature (transistor, converter, resistor, regulator, lid)",0.9447 K,<= 5 K,PASS
+sch_tb26_heat,"The same, both battery banks at the limit of rule 12, 25 C room: hottest point of the case",49.5 C,<= 60 C,PASS
+sch_tb26_heat,"Four channels, source, 5 V, 1 A: highest room temperature with every LM339 and LM393 at 70 C or less",39.41 C,>= 30 C,PASS
+sch_tb26_heat,"The same, both battery banks at the limit of rule 12: highest room temperature with every LM339 and LM393 at 70 C or less",32.96 C,>= 30 C,PASS
+sch_tb26_heat,"Four channels, source, 5 V, 1 A: warm-up of the amplifiers, their resistors, the reference and the shunts against idle, warmest (U405)",16.83 K,<= 25 K,PASS
+sch_tb26_heat,"The same, both battery banks at the limit of rule 12: warm-up of the amplifiers, their resistors, the reference and the shunts against idle, warmest (R254)",23.76 K,<= 25 K,PASS
+sch_tb26_heat,"Channel 1 alone, source, 5 V, 1 A: warm-up of its amplifiers",9.212 K,<= 25 K,PASS
+sch_tb26_heat,"   while the MCU, whose thermometer rule 17 uses, warms up by",1.652 K,<= 5 K,PASS
+sch_tb26_heat,   amplifiers of channels 2 to 4,2.664 K,<= 5 K,PASS
+sch_tb26_heat,Warm-up from cold: 63 % of the final temperature after,19.26 min,10 .. 120 min,PASS
+sch_tb26_heat,   90 % after,46.81 min,20 .. 300 min,PASS
+sch_tb26_heat,"Ammeter shorted: 3.6 W in one pass transistor for 50 ms, six times as long as until the latch opens: junction",77.19 C,<= 150 C,PASS
+sch_tb26_heat,"Short behind the 6.2 ohm branch: 3.9 W for 0.4 s, until the firmware ends it (tb20): film",95.02 C,<= 155 C,PASS
+sch_tb26_heat,Short behind the 12 ohm branch: 2.2 W more for 1 s: film,109.4 C,<= 155 C,PASS

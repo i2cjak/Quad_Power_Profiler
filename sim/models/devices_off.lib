@@ -1,0 +1,42 @@
+* Unpowered ICs: only their input/output protection diodes and off-state switches remain. Loaded ahead of devices.lib, first definition wins.
+.model DESDO D(Is=1e-15 N=1.0 Rs=80 Cjo=0.5p)
+.subckt OPGEN p n vcc vee out params: gbw=10meg sr=20e6 aol=1e6 vos=0 p2=20meg ro=100 isc=60m
+De1 p vcc DESDO
+De2 vee p DESDO
+De3 n vcc DESDO
+De4 vee n DESDO
+De5 out vcc DESDO
+De6 vee out DESDO
+Rl vcc vee 1e9
+.ends
+.subckt CMP3208 p n o gnd params: vos=0 hys=2m
+De1 p v5 DESDO
+De2 gnd p DESDO
+De3 n v5 DESDO
+De4 gnd n DESDO
+De6 gnd o DESDO
+Ro o gnd 1e9
+.ends
+.subckt GDRV in o vdd gnd en
+Rin in 0 400k
+Ren en vdd 200k
+Rk o gnd 20k
+De1 o vdd DESDO
+.ends
+.subckt SPDT12 com no nc sel
+De1 com v12 DESDO
+De2 no v12 DESDO
+De3 nc v12 DESDO
+Rs sel 0 100k
+Ro com 0 1e9
+.ends
+.subckt HC194 s0 s1 clk mrn q0 q1 q2 q3
+R1 s0 0 1e9
+R2 s1 0 1e9
+R3 clk 0 1e9
+R4 mrn 0 1e9
+R5 q0 0 10k
+R6 q1 0 10k
+R7 q2 0 10k
+R8 q3 0 10k
+.ends
